@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 08:38-0500\n"
+"POT-Creation-Date: 2026-12-01 10:23-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -466,7 +466,7 @@ msgstr ""
 # File: console/src/Xml/Command/Amadeus/CreateCar.php, line: 292
 # File: console/src/Xml/Command/Amadeus/CreateCar.php, line: 395
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10928
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2464
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2475
 msgid "Credit Card"
 msgstr ""
 #
@@ -474,7 +474,7 @@ msgstr ""
 # File: console/src/Xml/Command/Amadeus/CreateAir.php, line: 1038
 # File: console/src/Xml/Command/Amadeus/CreateCar.php, line: 298
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10925
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2461
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2472
 msgid "Cash"
 msgstr ""
 #
@@ -499,7 +499,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3250
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 455
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 165
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1997
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2008
 # File: console/src/Xml/Command/Sabre/CreateAir.php, line: 702
 # File: console/src/Xml/Command/Sabre/CreateAir.php, line: 4281
 # File: console/src/Xml/Command/Sabre/CreateCar.php, line: 210
@@ -518,7 +518,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3101
 # File: console/src/Xml/Command/Reservations.php, line: 3252
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 167
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1999
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2010
 # File: console/src/Xml/Command/Sabre/CreateAir.php, line: 704
 # File: console/src/Xml/Command/Sabre/CreateAir.php, line: 4283
 # File: console/src/Xml/Command/Sabre/CreateCar.php, line: 212
@@ -1153,9 +1153,9 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11283
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11284
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11368
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2820
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2821
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2905
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2831
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2832
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2916
 msgid "Congratulations"
 msgstr ""
 #
@@ -1163,7 +1163,7 @@ msgstr ""
 # File: console/src/Xml/Command/Costamar/points.php, line: 110
 # File: console/src/Xml/Command/Costamar/pointssend.php, line: 97
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11289
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2826
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2837
 msgid "Congratulations, You May Now Redeem Your Balance Rewards."
 msgstr ""
 #
@@ -1171,7 +1171,7 @@ msgstr ""
 # File: console/src/Xml/Command/Costamar/points.php, line: 111
 # File: console/src/Xml/Command/Costamar/pointssend.php, line: 98
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11290
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2827
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2838
 msgid "You may choose to redeem your points now or you may choose to accumulate additional points over time. Please feel free to contact us with any questions and good luck accumulating as many points as possible."
 msgstr ""
 #
@@ -1179,7 +1179,7 @@ msgstr ""
 # File: console/src/Xml/Command/Costamar/points.php, line: 177
 # File: console/src/Xml/Command/Costamar/pointssend.php, line: 165
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11367
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2904
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2915
 msgid "Congratulations - Rewards Credit"
 msgstr ""
 #
@@ -1193,7 +1193,7 @@ msgstr ""
 # File: console/src/Xml/Command/Costamar/points.php, line: 184
 # File: console/src/Xml/Command/Costamar/pointssend.php, line: 172
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11374
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2911
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2922
 msgid "Reservation Reference:"
 msgstr ""
 #
@@ -2375,167 +2375,167 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10931
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10951
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2467
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2487
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2478
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2498
 msgid "Unknown"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10936
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2472
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2483
 msgid "Total Payment"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10939
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2475
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2486
 msgid "1st Payment"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10942
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2478
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2489
 msgid "2nd Payment"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10945
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2481
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2492
 msgid "3rd Payment"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10948
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2484
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2495
 msgid "4th Payment"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10992
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2528
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2539
 msgid "Settlement"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10997
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2533
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2544
 msgid "New Payment/Settlement has been posted."
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10998
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2534
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2545
 msgid "Reservation #:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11000
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2536
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2547
 msgid "Country of Payment:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11002
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2538
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2549
 msgid "Type of Payment:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11004
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2540
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2551
 msgid "Payment Method:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11007
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2543
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2554
 msgid "Receipt Number:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11011
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2547
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2558
 msgid "Approval Number:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11014
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2550
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2561
 msgid "Amount:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11016
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2552
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2563
 # File: console/src/Xml/Command/Templates/reservation.phtml, line: 445
 # File: console/src/Xml/Command/Templates/reservation.phtml, line: 490
 msgid "Date:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11019
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2555
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2566
 msgid "Account Id:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11023
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2559
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2570
 msgid "PNR/Reference:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11373
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2910
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2921
 msgid "Balance Rewards have been credited to"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11535
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11536
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3460
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3461
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3471
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3472
 msgid "Moneygram Payment Initiated"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11538
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11539
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3463
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3464
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3474
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3475
 msgid "Moneygram Payment Confirmed"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11541
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11542
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3466
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3467
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3477
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3478
 msgid "Moneygram Payment"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11549
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3474
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3485
 msgid "We are pleased to inform you that a customer has initiated a reservation payment using Moneygram for one of your reservations. The payment details are as follows:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11550
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3475
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3486
 msgid "Reservation ID:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11552
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3477
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3488
 msgid "Account Number:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11554
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3479
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3490
 msgid "Sender:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11555
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3480
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3491
 # File: console/src/Xml/Command/Templates/voucher2.phtml, line: 63
 msgid "Address:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11556
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3481
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3492
 msgid "Total amount:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11557
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3482
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3493
 msgid "Moneygram reference number:"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11560
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3485
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3496
 msgid "NOTE: This is NOT a payment confirmation. This is to inform you that the customer has initiated the payment."
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 11562
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3487
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 3498
 msgid "Please confirm the receipt of the payment and update the reservation status if required. If you have any questions or concerns, please contact customer support."
 msgstr ""
 #
