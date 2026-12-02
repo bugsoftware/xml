@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 11:02-0500\n"
+"POT-Creation-Date: 2026-12-02 12:51-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -251,9 +251,6 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 9679
 # File: console/src/Xml/Command/Reservations.php, line: 3390
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 376
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1009
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1010
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1013
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 395
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 396
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 399
@@ -266,6 +263,9 @@ msgstr ""
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 942
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 943
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 946
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1009
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1010
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1013
 # File: console/src/Xml/Command/Roomer/CreateHotel.php, line: 296
 # File: console/src/Xml/Command/Roomer/CreateHotel.php, line: 297
 # File: console/src/Xml/Command/Roomer/CreateHotel.php, line: 300
@@ -424,11 +424,11 @@ msgstr ""
 # File: console/src/Xml/Command/PricelineNet/CreateHotel.php, line: 590
 # File: console/src/Xml/Command/PricelineNet/CreateHotel.php, line: 678
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 9679
-# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1013
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 399
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 735
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 814
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 946
+# File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 1013
 # File: console/src/Xml/Command/Roomer/CreateHotel.php, line: 300
 # File: console/src/Xml/Command/RoomsXML/CreateHotel.php, line: 373
 # File: console/src/Xml/Command/Sabre/CancelAir.php, line: 363
@@ -1673,10 +1673,16 @@ msgstr ""
 msgid "Customers Credit Card Number is Available"
 msgstr ""
 #
+# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7443
+# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7555
 # File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7752
 # File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7864
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2652
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2751
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4577
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4676
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4761
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4860
 # File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2456
 # File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7672
 # File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7784
@@ -1686,19 +1692,19 @@ msgstr ""
 # File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3721
 # File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2697
 # File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2915
-# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7443
-# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7555
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4761
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4860
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4577
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4676
 msgid "Invoice has been created"
 msgstr ""
 #
+# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7444
+# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7556
 # File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7753
 # File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7865
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2653
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2752
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4578
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4677
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4762
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4861
 # File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2457
 # File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2570
 # File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2684
@@ -1711,22 +1717,22 @@ msgstr ""
 # File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3722
 # File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2698
 # File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2916
-# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7444
-# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7556
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4762
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4861
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4578
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4677
 msgid "View Reservation"
 msgstr ""
 #
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2492
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4590
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4410
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4590
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new_cb.php, line: 2081
 # File: console/src/Xml/Command/Travelport/sendtoaccounting.php, line: 800
 # File: console/src/Xml/Senju/Invoicer.php, line: 400
 msgid "Invoice Generated in Globalware - Reservation Confirmation"
+msgstr ""
+#
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 322
+# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission.php, line: 239
+# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission_gw5.php, line: 223
+msgid "Action Required: Assign Branch in Agent Profile for Invoice Upload"
 msgstr ""
 #
 # File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2569
@@ -1741,12 +1747,6 @@ msgstr ""
 # File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2612
 # File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2832
 msgid "Invoice Generated in Globalware - Reservation Confirmation - SFEE"
-msgstr ""
-#
-# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission.php, line: 239
-# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission_gw5.php, line: 223
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 322
-msgid "Action Required: Assign Branch in Agent Profile for Invoice Upload"
 msgstr ""
 #
 # File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3642
@@ -6774,10 +6774,6 @@ msgstr ""
 #
 # File: console2/src/Command/Templates/clickandbook_retarget_agent_1.php, line: 22
 msgid "Complete Registration"
-msgstr ""
-#
-# File: console2/vendor/sendgrid/php-http-client/test/unit/ClientTest.php, line: 41
-msgid "test"
 msgstr ""
 #
 # File: src/App/Action/AIC/SearchHotels.php, line: 353
