@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 06:38-0500\n"
+"POT-Creation-Date: 2026-12-03 08:14-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1725,7 +1725,7 @@ msgstr ""
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4590
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new_cb.php, line: 2081
 # File: console/src/Xml/Command/Travelport/sendtoaccounting.php, line: 800
-# File: console/src/Xml/Senju/Invoicer.php, line: 400
+# File: console/src/Xml/Senju/Invoicer.php, line: 407
 msgid "Invoice Generated in Globalware - Reservation Confirmation"
 msgstr ""
 #
@@ -1755,7 +1755,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Globalware/shared_cruises.php, line: 151
 # File: console/src/Xml/Command/Globalware/shared_cruises_senju.php, line: 161
-# File: console/src/Xml/Senju/Invoicer.php, line: 440
+# File: console/src/Xml/Senju/Invoicer.php, line: 447
 msgid "Action Required: Invoice Upload Pending – Cruise reservation must be reviewed before invoice issuance; the invoice will remain on hold until approved by the cruises department"
 msgstr ""
 #
