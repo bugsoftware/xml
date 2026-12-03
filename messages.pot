@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 14:18-0500\n"
+"POT-Creation-Date: 2026-12-03 16:20-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -966,7 +966,6 @@ msgstr ""
 # File: console/src/Xml/Command/Costamar/clickandbook_fails.php, line: 686
 # File: console/src/Xml/Command/Costamar/clickandbook_fails.php, line: 688
 # File: console/src/Xml/Command/Templates/agent_disable.phtml, line: 17
-# File: console/src/Xml/Command/Templates/message.phtml, line: 252
 # File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 20
@@ -986,6 +985,7 @@ msgstr ""
 # File: src/App/Action/AgentsCreateTokenAction.php, line: 488
 # File: src/App/Action/CustomersProfileUpdateAction.php, line: 534
 # File: src/App/Action/CustomersProfileUpdateAction.php, line: 801
+# File: tmp/backup-20261203/message.phtml, line: 252
 msgid "Dear"
 msgstr ""
 #
@@ -3175,8 +3175,9 @@ msgstr ""
 msgid "Your MoneyGram Order Confirmation and Reference Number"
 msgstr ""
 #
-# File: console/src/Xml/Command/Sendmessage.php, line: 416
+# File: console/src/Xml/Command/Sendmessage.php, line: 430
 # File: console/src/Xml/Command/Sendvoucher.php, line: 3076
+# File: tmp/backup-20261203/Sendmessage.php, line: 416
 msgid "Travel Confirmation"
 msgstr ""
 #
@@ -4060,39 +4061,6 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/invoice.phtml, line: 294
 msgid "Total:"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/message.phtml, line: 259
-msgid "View Terms & Conditions"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/message.phtml, line: 259
-# File: console/src/Xml/Command/Templates/voucher.phtml, line: 329
-# File: src/App/Action/Coming2/HotelParallelParse.php, line: 92
-# File: src/App/Action/Coming2/MultiPolicies.php, line: 308
-# File: src/App/Action/Coming2/Policies.php, line: 295
-# File: src/App/Action/Coming2/SearchHotels.php, line: 287
-# File: src/App/Action/Hotelbeds/PoliciesXML.php, line: 226
-# File: src/App/Action/Hotelbeds/PoliciesXML.php, line: 227
-# File: src/App/Action/Hotelbeds/PoliciesXML.php, line: 229
-# File: src/App/Action/MikiTravel/Hotel.php, line: 331
-# File: src/App/Action/MikiTravel/Hotel.php, line: 333
-# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 69
-# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 72
-# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 74
-# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 98
-# File: src/App/Action/MikiTravel/SearchHotels.php, line: 354
-# File: src/App/Action/MikiTravel/SearchHotels.php, line: 357
-# File: src/App/Action/MikiTravel/SearchHotels.php, line: 359
-# File: src/App/Action/MikiTravel/SearchHotels.php, line: 383
-# File: src/App/Action/Shared/AddActivity.php, line: 58
-# File: src/App/Action/Shared/AddActivity.php, line: 172
-# File: src/App/Action/Shared/AddActivity.php, line: 173
-msgid "Pay"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/message.phtml, line: 262
-msgid "Best Regards"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 22
@@ -6400,6 +6368,31 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 325
 msgid "Deposit Policy"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/voucher.phtml, line: 329
+# File: src/App/Action/Coming2/HotelParallelParse.php, line: 92
+# File: src/App/Action/Coming2/MultiPolicies.php, line: 308
+# File: src/App/Action/Coming2/Policies.php, line: 295
+# File: src/App/Action/Coming2/SearchHotels.php, line: 287
+# File: src/App/Action/Hotelbeds/PoliciesXML.php, line: 226
+# File: src/App/Action/Hotelbeds/PoliciesXML.php, line: 227
+# File: src/App/Action/Hotelbeds/PoliciesXML.php, line: 229
+# File: src/App/Action/MikiTravel/Hotel.php, line: 331
+# File: src/App/Action/MikiTravel/Hotel.php, line: 333
+# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 69
+# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 72
+# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 74
+# File: src/App/Action/MikiTravel/HotelParallelParse.php, line: 98
+# File: src/App/Action/MikiTravel/SearchHotels.php, line: 354
+# File: src/App/Action/MikiTravel/SearchHotels.php, line: 357
+# File: src/App/Action/MikiTravel/SearchHotels.php, line: 359
+# File: src/App/Action/MikiTravel/SearchHotels.php, line: 383
+# File: src/App/Action/Shared/AddActivity.php, line: 58
+# File: src/App/Action/Shared/AddActivity.php, line: 172
+# File: src/App/Action/Shared/AddActivity.php, line: 173
+# File: tmp/backup-20261203/message.phtml, line: 259
+msgid "Pay"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 329
@@ -10084,4 +10077,12 @@ msgstr ""
 #
 # File: translate-dummy.php, line: 24
 msgid "Child discount"
+msgstr ""
+#
+# File: tmp/backup-20261203/message.phtml, line: 259
+msgid "View Terms & Conditions"
+msgstr ""
+#
+# File: tmp/backup-20261203/message.phtml, line: 262
+msgid "Best Regards"
 msgstr ""
