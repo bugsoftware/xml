@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 13:04-0500\n"
+"POT-Creation-Date: 2026-12-03 14:05-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1815,6 +1815,27 @@ msgstr ""
 msgid "Cancelled"
 msgstr ""
 #
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 499
+# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 130
+msgid "Airline Tickets Issued"
+msgstr ""
+#
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 500
+# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 136
+msgid "Your e‑tickets for booking"
+msgstr ""
+#
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 500
+# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 136
+msgid "are now available."
+msgstr ""
+#
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 502
+# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 134
+# File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 558
+msgid "Ticket"
+msgstr ""
+#
 # File: console/src/Xml/Command/Newsletter/broadcast.php, line: 372
 msgid "To stop receiving these emails"
 msgstr ""
@@ -3002,27 +3023,6 @@ msgstr ""
 #
 # File: console/src/Xml/Command/SendPushNotification.php, line: 178
 msgid "is now confirmed."
-msgstr ""
-#
-# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 130
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 480
-msgid "Airline Tickets Issued"
-msgstr ""
-#
-# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 134
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 483
-# File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 558
-msgid "Ticket"
-msgstr ""
-#
-# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 136
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 481
-msgid "Your e‑tickets for booking"
-msgstr ""
-#
-# File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 136
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 481
-msgid "are now available."
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/SendQuote.php, line: 227
