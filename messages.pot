@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 16:20-0500\n"
+"POT-Creation-Date: 2026-12-04 02:26-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -441,6 +441,7 @@ msgstr ""
 # File: console/src/Xml/Command/TBO/CreateHotel.php, line: 938
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 837
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 980
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 65
 # File: console/src/Xml/Command/Tourico/CreateCar.php, line: 320
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 354
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 748
@@ -835,16 +836,16 @@ msgstr ""
 msgid "Status:"
 msgstr ""
 #
-# File: console/src/Xml/Command/Cancellations.php, line: 2158
+# File: console/src/Xml/Command/Cancellations.php, line: 2175
 msgid "Unable to detect deadline"
 msgstr ""
 #
-# File: console/src/Xml/Command/Cancellations.php, line: 2262
-# File: console/src/Xml/Command/Cancellations.php, line: 2307
-# File: console/src/Xml/Command/Cancellations.php, line: 2352
-# File: console/src/Xml/Command/Cancellations.php, line: 2397
-# File: console/src/Xml/Command/Cancellations.php, line: 2442
-# File: console/src/Xml/Command/Cancellations.php, line: 2491
+# File: console/src/Xml/Command/Cancellations.php, line: 2279
+# File: console/src/Xml/Command/Cancellations.php, line: 2324
+# File: console/src/Xml/Command/Cancellations.php, line: 2369
+# File: console/src/Xml/Command/Cancellations.php, line: 2414
+# File: console/src/Xml/Command/Cancellations.php, line: 2459
+# File: console/src/Xml/Command/Cancellations.php, line: 2508
 msgid "*PENDING* Payment Reservation"
 msgstr ""
 #
@@ -3607,6 +3608,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 751
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 766
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 791
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 94
 msgid "Hotel"
 msgstr ""
 #
@@ -3646,6 +3648,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/t1/index.phtml, line: 523
 # File: console/src/Xml/Command/Templates/t1/index.phtml, line: 593
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 1070
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 106
 msgid "Total"
 msgstr ""
 #
@@ -4463,6 +4466,7 @@ msgid "Breakdown of emails sent by agent"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 43
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 120
 msgid "Agent"
 msgstr ""
 #
@@ -4791,6 +4795,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/reservation.phtml, line: 180
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 834
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 99
 msgid "Room"
 msgstr ""
 #
@@ -5311,6 +5316,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 559
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 712
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 114
 msgid "Passenger"
 msgstr ""
 #
@@ -5803,6 +5809,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 706
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 868
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 952
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 103
 msgid "Confirmation"
 msgstr ""
 #
@@ -6631,6 +6638,99 @@ msgstr ""
 msgid "This offer is valid across all products - hotels, flights, transfers, tours, and more."
 msgstr ""
 #
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 33
+msgid "In penalty"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 34
+msgid "This reservation is now under cancellation penalty"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 36
+msgid "Last day"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 37
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 40
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 43
+#, php-format
+msgid "Cancellation charges start on %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 39
+msgid "1 day left"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 42
+#, php-format
+msgid "%s days left"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
+#, php-format
+msgid "Dear %s,"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
+msgid "Dear agent,"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 55
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 65
+msgid "Payment pending"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 63
+msgid "TEST - sent from the console, the agent did not receive this message."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 69
+msgid "Internal copy of the notice sent to the agent: the reservation below is confirmed with the supplier and has not been paid."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 73
+#, php-format
+msgid "Your reservation #%s is confirmed but has not been paid, and its free cancellation period ended on %s. Cancelling it now incurs charges."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 74
+msgid "Please settle the payment as soon as possible."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 76
+#, php-format
+msgid "Your reservation #%s is confirmed but has not been paid. From %s it will incur cancellation charges."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 77
+msgid "Please settle the payment or cancel the reservation before that date to avoid penalties."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 83
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 105
+msgid "Charges apply from"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 87
+msgid "Amount pending"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 101
+msgid "Check-in"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 101
+msgid "Check-out"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 132
+msgid "View reservation and pay"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 134
+msgid "This is an automated reminder. If the payment has already been made, please disregard this message."
+msgstr ""
+#
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 117
 msgid "Thank you for your order. Unfortunately, the airline did not accept your credit card as the form of payment for the tickets. Please click below to update your payment information."
 msgstr ""
@@ -6694,6 +6794,16 @@ msgstr ""
 #
 # File: console/src/Xml/Command/cybersource.php, line: 1466
 msgid "Please review reservation."
+msgstr ""
+#
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 534
+#, php-format
+msgid "Payment pending: reservation #%s is under cancellation penalty"
+msgstr ""
+#
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 536
+#, php-format
+msgid "Payment pending: reservation #%s enters cancellation penalty on %s"
 msgstr ""
 #
 # File: console/vendor/sendgrid/php-http-client/test/unit/ClientTest.php, line: 41
