@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 02:49-0500\n"
+"POT-Creation-Date: 2026-12-05 09:01-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -301,12 +301,8 @@ msgstr ""
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 977
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 980
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 995
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 86
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 25
 # File: console/src/Xml/Command/Tourico/CreateCar.php, line: 316
 # File: console/src/Xml/Command/Tourico/CreateCar.php, line: 317
 # File: console/src/Xml/Command/Tourico/CreateCar.php, line: 320
@@ -967,12 +963,12 @@ msgstr ""
 # File: console/src/Xml/Command/Costamar/clickandbook_fails.php, line: 686
 # File: console/src/Xml/Command/Costamar/clickandbook_fails.php, line: 688
 # File: console/src/Xml/Command/Templates/agent_disable.phtml, line: 17
-# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 20
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 20
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 20
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 20
+# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 16
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 16
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 17
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 17
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 20
-# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 20
+# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 16
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_newaffiliate.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_newagent.phtml, line: 20
@@ -980,7 +976,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_newsletters_detail.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_newsubagent.phtml, line: 20
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 20
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 16
 # File: console/src/Xml/Command/Templates/notification_sfee.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_twilio.phtml, line: 20
 # File: src/App/Action/AgentsCreateTokenAction.php, line: 488
@@ -1770,11 +1766,11 @@ msgstr ""
 #
 # File: console/src/Xml/Command/HotelDO/CreateHotel.php, line: 302
 # File: console/src/Xml/Command/HotelDO/CreateHotel.php, line: 346
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 187
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 196
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 196
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 206
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 191
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 31
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 31
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 31
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 33
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 31
 msgid "Status"
 msgstr ""
 #
@@ -1871,12 +1867,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 358
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 360
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 362
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 79
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 18
 msgid "Reservation Pending"
 msgstr ""
 #
@@ -1884,13 +1876,9 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5226
 # File: console/src/Xml/Command/Reservations.php, line: 3378
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 364
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 80
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 92
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 19
 msgid "Reservation Confirmed"
 msgstr ""
 #
@@ -1898,12 +1886,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5228
 # File: console/src/Xml/Command/Reservations.php, line: 3380
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 366
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 81
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 20
 msgid "Reservation Cancelled"
 msgstr ""
 #
@@ -1911,12 +1895,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5230
 # File: console/src/Xml/Command/Reservations.php, line: 3382
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 368
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 82
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 21
 msgid "Reservation Waiting Confirmation"
 msgstr ""
 #
@@ -1924,12 +1904,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5232
 # File: console/src/Xml/Command/Reservations.php, line: 3384
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 370
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 83
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 22
 msgid "Checked In"
 msgstr ""
 #
@@ -1937,12 +1913,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5234
 # File: console/src/Xml/Command/Reservations.php, line: 3386
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 372
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 84
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 23
 msgid "Checked Out"
 msgstr ""
 #
@@ -1950,12 +1922,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5236
 # File: console/src/Xml/Command/Reservations.php, line: 3388
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 374
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 85
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 24
 msgid "Complete"
 msgstr ""
 #
@@ -1967,17 +1935,9 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3423
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 378
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 409
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 87
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 26
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 45
 msgid "Supervisor Action Required"
 msgstr ""
 #
@@ -1985,12 +1945,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5242
 # File: console/src/Xml/Command/Reservations.php, line: 3394
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 380
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 88
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 27
 msgid "Queue Reservation for Processing"
 msgstr ""
 #
@@ -1998,12 +1954,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5244
 # File: console/src/Xml/Command/Reservations.php, line: 3396
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 382
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 95
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 31
 msgid "Unknown Status"
 msgstr ""
 #
@@ -2015,16 +1967,10 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3403
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 387
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 389
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 212
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 252
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 216
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 34
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 35
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 52
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 53
 msgid "Awaiting Payment"
 msgstr ""
 #
@@ -2032,11 +1978,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5253
 # File: console/src/Xml/Command/Reservations.php, line: 3405
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 391
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 36
 msgid "Payment Received"
 msgstr ""
 #
@@ -2044,11 +1986,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5255
 # File: console/src/Xml/Command/Reservations.php, line: 3407
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 393
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 37
 msgid "Payment Refunded"
 msgstr ""
 #
@@ -2056,11 +1994,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5257
 # File: console/src/Xml/Command/Reservations.php, line: 3409
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 395
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 38
 msgid "Chargeback"
 msgstr ""
 #
@@ -2068,11 +2002,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5259
 # File: console/src/Xml/Command/Reservations.php, line: 3411
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 397
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 39
 msgid "Payment On Hold"
 msgstr ""
 #
@@ -2080,16 +2010,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5261
 # File: console/src/Xml/Command/Reservations.php, line: 3413
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 399
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 212
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 252
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 216
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 40
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 57
 msgid "Partially Paid"
 msgstr ""
 #
@@ -2097,16 +2019,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5263
 # File: console/src/Xml/Command/Reservations.php, line: 3415
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 401
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 212
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 252
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 216
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 41
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 55
 msgid "Awaiting Refund"
 msgstr ""
 #
@@ -2114,11 +2028,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5265
 # File: console/src/Xml/Command/Reservations.php, line: 3417
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 403
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 42
 msgid "Awaiting Capture"
 msgstr ""
 #
@@ -2126,16 +2036,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5267
 # File: console/src/Xml/Command/Reservations.php, line: 3419
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 405
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 212
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 252
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 216
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 43
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 58
 msgid "Payment Cancelled"
 msgstr ""
 #
@@ -2143,11 +2045,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5269
 # File: console/src/Xml/Command/Reservations.php, line: 3421
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 407
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 44
 msgid "Exception Payment Status"
 msgstr ""
 #
@@ -2155,11 +2053,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5273
 # File: console/src/Xml/Command/Reservations.php, line: 3425
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 411
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 46
 msgid "Payment Failed"
 msgstr ""
 #
@@ -2167,21 +2061,13 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5275
 # File: console/src/Xml/Command/Reservations.php, line: 3427
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 413
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 47
 msgid "Queue Payment for Processing"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3209
 # File: console/src/Xml/Command/Reservations.php, line: 3429
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 48
 msgid "GDS Payment"
 msgstr ""
 #
@@ -2195,16 +2081,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5277
 # File: console/src/Xml/Command/Reservations.php, line: 3433
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 415
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 212
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 236
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 250
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 252
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 215
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 216
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 49
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 59
 msgid "Unknown Payment Status"
 msgstr ""
 #
@@ -3209,31 +3087,32 @@ msgid "Exception Error - Initial search time - 30 minutes have passed, session e
 msgstr ""
 #
 # File: console/src/Xml/Command/SupplierPayments.php, line: 4828
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 19
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 168
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 12
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 13
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 14
 msgid "Supplier Payments"
 msgstr ""
 #
 # File: console/src/Xml/Command/SupplierPayments.php, line: 4999
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 167
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 162
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 162
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 162
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 14
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 14
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 14
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 14
 msgid "Check in Report"
 msgstr ""
 #
 # File: console/src/Xml/Command/SupplierPaymentsActivities.php, line: 235
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 19
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 12
 msgid "Activities Check in Report"
 msgstr ""
 #
 # File: console/src/Xml/Command/SupplierPaymentsCruises.php, line: 211
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 19
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 12
 msgid "Cruises Check in Report"
 msgstr ""
 #
 # File: console/src/Xml/Command/SupplierPaymentsTransfers.php, line: 210
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 19
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 12
 msgid "Transfers Check in Report"
 msgstr ""
 #
@@ -3265,17 +3144,17 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 27
 # File: console/src/Xml/Command/Templates/notification_booking_cruises.phtml, line: 31
 # File: console/src/Xml/Command/Templates/notification_branch.phtml, line: 33
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 31
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 32
 # File: console/src/Xml/Command/Templates/notification_cruises_approval.phtml, line: 38
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 28
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 28
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 33
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 33
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 32
 # File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 27
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 32
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 49
 # File: console/src/Xml/Command/Templates/notification_newsletters_detail.phtml, line: 36
 # File: console/src/Xml/Command/Templates/notification_payment_cruises.phtml, line: 30
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 31
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 32
 # File: console/src/Xml/Command/Templates/notification_settlement_cruises.phtml, line: 30
 # File: console/src/Xml/Command/Templates/notification_sfee.phtml, line: 32
 # File: console/src/Xml/Command/Templates/notification_twilio.phtml, line: 32
@@ -3561,50 +3440,71 @@ msgstr ""
 msgid "Write us"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 19
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 218
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 12
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 16
 msgid "Hotels Check in Report"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 167
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 13
+msgid "Hotels"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 15
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 17
 msgid "Reservations due to checkin in the next 14 days"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 170
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 167
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 167
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 167
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 173
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 22
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 22
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 22
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 22
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 22
+msgid "Reservations"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 23
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 23
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 23
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 23
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 23
+msgid "No reservations found for this period."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 25
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 25
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 25
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 25
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 71
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 299
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 25
 msgid "Reservation Id"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 172
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 171
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 171
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 171
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 176
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 26
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 26
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 26
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 26
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 101
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 26
 msgid "Reservation Date"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 175
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 27
 msgid "Check in Date"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 178
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 28
 msgid "Check out Date"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 181
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 186
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 186
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 196
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 29
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 29
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 29
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 31
 msgid "Guest(s)"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 184
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 30
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 751
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 766
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 791
@@ -3612,36 +3512,34 @@ msgstr ""
 msgid "Hotel"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 190
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 201
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 201
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 211
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 185
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 194
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 32
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 32
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 32
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 34
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 32
 msgid "Payment"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 193
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 206
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 206
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 216
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 197
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 33
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 33
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 33
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 35
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 33
 msgid "Supplier Payment Status"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 196
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 211
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 221
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 200
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 34
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 34
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 34
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 36
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 34
 msgid "Net"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 199
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 216
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 216
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 226
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 203
+# File: console/src/Xml/Command/Templates/checkin.phtml, line: 35
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 35
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 35
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 37
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 2945
 # File: console/src/Xml/Command/Templates/t1/index.phtml, line: 385
 # File: console/src/Xml/Command/Templates/t1/index.phtml, line: 456
@@ -3649,112 +3547,83 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/t1/index.phtml, line: 593
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 1070
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 106
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 35
 msgid "Total"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
-# File: console/src/Xml/Command/Templates/voucher.phtml, line: 78
-msgid "New Reservation"
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 13
+msgid "Activities"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
-# File: console/src/Xml/Command/Templates/voucher.phtml, line: 89
-msgid "Queue Reservation for Cancellation"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
-msgid "Pending Review - Fraud"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 210
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 234
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 248
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 214
-msgid "Recovered Booking"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 212
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 252
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 216
-msgid "Payment Sent"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkin.phtml, line: 212
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 238
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 252
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 216
-msgid "Payment Refund"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 162
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 15
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 17
 msgid "Activities Reservations due to checkin in the next 14 days"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 176
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 176
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 176
-msgid "Service Date"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 181
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 181
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 201
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 188
-msgid "Supplier"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 191
-msgid "Activity/Tour"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 254
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 16
 msgid "Activities Check In report"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 162
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 27
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 27
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 27
+msgid "Service Date"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 28
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 28
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 32
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 30
+msgid "Supplier"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkinactivities.phtml, line: 30
+msgid "Activity/Tour"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 13
+msgid "Cruises"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 15
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 17
 msgid "Cruises Reservations due to checkin in the next 14 days"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 191
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 16
+msgid "Cruises Check In report"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 30
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 2615
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 63
 msgid "Ship"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 254
-msgid "Cruises Check In report"
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 13
+# File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1307
+msgid "Transfers"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 162
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 15
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 17
 msgid "Transfers Reservations due to checkin in the next 14 days"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 181
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 16
+msgid "Transfers Check In report"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 28
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1844
 msgid "Transfer"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 186
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 29
 msgid "Origin"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 191
+# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 30
 # File: console/src/Xml/Command/Templates/distributions.phtml, line: 139
 # File: console/src/Xml/Command/Templates/invoice.phtml, line: 156
 # File: console/src/Xml/Command/Templates/reservation.phtml, line: 313
@@ -3762,10 +3631,6 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 2321
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 461
 msgid "Destination"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 268
-msgid "Transfers Check In report"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/clickandbook_retargeting.phtml, line: 19
@@ -4066,15 +3931,19 @@ msgstr ""
 msgid "Total:"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 22
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 22
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 22
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 22
+# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 12
+msgid "Air Sales Report"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 18
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 18
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 19
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 19
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 22
-# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 22
+# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 18
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 22
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 22
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 22
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 18
 # File: console/src/Xml/Command/Templates/notification_sfee.phtml, line: 22
 # File: console/src/Xml/Command/Templates/notification_twilio.phtml, line: 22
 # File: console/src/Xml/Command/Templates/review.phtml, line: 22
@@ -4082,11 +3951,11 @@ msgstr ""
 msgid "We hope this message finds you well."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 23
+# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 19
 msgid "Please find attached the Air Sales Report for this year. This report provides a comprehensive overview of our direct air sales performance."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 24
+# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 22
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 29
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 29
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 38
@@ -4096,13 +3965,13 @@ msgstr ""
 msgid "Please review your account for additional information."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 25
+# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 24
 # File: console/src/Xml/Command/Templates/notification_booking_cruises.phtml, line: 28
 # File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 29
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 26
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 26
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 30
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 30
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 30
-# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 25
+# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 24
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 30
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 47
 # File: console/src/Xml/Command/Templates/notification_newsletters_detail.phtml, line: 34
@@ -4116,14 +3985,14 @@ msgstr ""
 msgid "Should you have any questions or require further assistance, do not hesitate to contact us."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 26
+# File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 25
 # File: console/src/Xml/Command/Templates/notification_booking_cruises.phtml, line: 30
 # File: console/src/Xml/Command/Templates/notification_branch.phtml, line: 32
 # File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 30
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 27
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 27
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 31
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 31
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 31
-# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 26
+# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 25
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 31
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 48
 # File: console/src/Xml/Command/Templates/notification_newsletters_detail.phtml, line: 35
@@ -4141,10 +4010,10 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_airreport.phtml, line: 28
 # File: console/src/Xml/Command/Templates/notification_booking_cruises.phtml, line: 32
 # File: console/src/Xml/Command/Templates/notification_branch.phtml, line: 34
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 32
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 33
 # File: console/src/Xml/Command/Templates/notification_cruises_approval.phtml, line: 39
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 29
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 29
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 34
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 34
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 33
 # File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 28
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 33
@@ -4155,7 +4024,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_newsletters_detail.phtml, line: 37
 # File: console/src/Xml/Command/Templates/notification_newsubagent.phtml, line: 41
 # File: console/src/Xml/Command/Templates/notification_payment_cruises.phtml, line: 31
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 32
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 33
 # File: console/src/Xml/Command/Templates/notification_settlement_cruises.phtml, line: 31
 # File: console/src/Xml/Command/Templates/notification_sfee.phtml, line: 33
 # File: console/src/Xml/Command/Templates/notification_twilio.phtml, line: 33
@@ -4185,12 +4054,12 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/notification_booking_cruises.phtml, line: 25
 # File: console/src/Xml/Command/Templates/notification_branch.phtml, line: 28
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 26
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 22
 # File: console/src/Xml/Command/Templates/notification_cruises_approval.phtml, line: 27
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 27
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 27
 # File: console/src/Xml/Command/Templates/notification_payment_cruises.phtml, line: 25
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 26
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 22
 # File: console/src/Xml/Command/Templates/notification_settlement_cruises.phtml, line: 25
 # File: console/src/Xml/Command/Templates/notification_sfee.phtml, line: 27
 msgid "Reservation Number:"
@@ -4221,10 +4090,8 @@ msgid "The system will continue trying to upload the invoice periodically, but i
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/notification_branch.phtml, line: 25
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 24
 # File: console/src/Xml/Command/Templates/notification_invoice.phtml, line: 24
 # File: console/src/Xml/Command/Templates/notification_mco.phtml, line: 24
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 24
 # File: console/src/Xml/Command/Templates/notification_sfee.phtml, line: 24
 msgid "Transaction Details"
 msgstr ""
@@ -4233,12 +4100,21 @@ msgstr ""
 msgid "Please update the branch in the agent’s profile so the upload can be completed successfully."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 23
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 12
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 12
+msgid "Terms and Conditions"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 19
 msgid "I am pleased to inform you that the customer has successfully signed the terms and conditions for their reservation. No further action is required at this time."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 28
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 28
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 24
+msgid "Signed"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_confirmed_signature.phtml, line: 27
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 27
 msgid "Please review your reservation for additional information."
 msgstr ""
 #
@@ -4276,32 +4152,49 @@ msgstr ""
 msgid "Thank you for your prompt attention to this matter."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 23
-msgid "As part of our regular security measures, we have reviewed user activity within our system. We have identified several agent accounts that have not logged in to their accounts in the past 30 days. For security reasons, these accounts have been disabled."
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 12
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 12
+msgid "Security notice"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 24
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 24
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 13
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 25
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 13
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 25
 msgid "A total of"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 24
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 13
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 25
 msgid "agents have been disabled due to inactivity."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 25
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 20
+msgid "As part of our regular security measures, we have reviewed user activity within our system. We have identified several agent accounts that have not logged in to their accounts in the past 30 days. For security reasons, these accounts have been disabled."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 23
+msgid "Agents disabled"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_disableagents.phtml, line: 28
 msgid "Please find the list of affected agents attached to this email."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 23
-msgid "For security reasons, we have recently conducted a review of user activity within the Click and Book administration area. As part of this review, we have identified several administration accounts that have not logged in for at least a month. To maintain the security and integrity of our system, these inactive accounts have been disabled."
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 24
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 13
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 25
 msgid "users have been disabled due to inactivity."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 25
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 20
+msgid "For security reasons, we have recently conducted a review of user activity within the Click and Book administration area. As part of this review, we have identified several administration accounts that have not logged in for at least a month. To maintain the security and integrity of our system, these inactive accounts have been disabled."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 23
+msgid "Users disabled"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_disableusers.phtml, line: 28
 msgid "Please find the list of affected users attached to this email."
 msgstr ""
 #
@@ -4313,11 +4206,15 @@ msgstr ""
 msgid "Invoice Number:"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 23
+# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 12
+msgid "Agents report"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 19
 msgid "Please find in attach report for Identifying Active Travel Agents with Low Customer Engagement (<= 200 customers). Attached report aims to identify travel agents who have a customer base of 200 or fewer clients."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 24
+# File: console/src/Xml/Command/Templates/notification_lowcustomers.phtml, line: 22
 msgid "Please review it for additional information."
 msgstr ""
 #
@@ -4541,8 +4438,12 @@ msgstr ""
 msgid "A new payment reservation has been received and requires your review. Please check the details and proceed with the necessary validation steps."
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 23
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 19
 msgid "This is to inform you that the customer has not yet signed the terms and conditions for their reservation. Please reach out to the customer at your earliest convenience to ensure that the terms and conditions are reviewed and signed."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/notification_pending_signature.phtml, line: 24
+msgid "Signature pending"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/notification_settlement_cruises.phtml, line: 22
@@ -4614,22 +4515,6 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/opencustomer.phtml, line: 13
 msgid "As our newest member, we'd like to extend to you a big welcome on behalf of the entire team. Thank you!"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 168
-msgid "due in the next 4 days"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 179
-msgid "Travel Date"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 182
-msgid "Payment Date"
-msgstr ""
-#
-# File: console/src/Xml/Command/Templates/payments.phtml, line: 222
-msgid "Supplier Payments report"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/quote_1.phtml, line: 203
@@ -5747,10 +5632,6 @@ msgstr ""
 msgid "at the end of trip"
 msgstr ""
 #
-# File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1307
-msgid "Transfers"
-msgstr ""
-#
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1308
 msgid "Transfer on Arrival"
 msgstr ""
@@ -6287,6 +6168,17 @@ msgstr ""
 msgid "Reservation Status"
 msgstr ""
 #
+# File: console/src/Xml/Command/Templates/voucher.phtml, line: 78
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 16
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 17
+msgid "New Reservation"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/voucher.phtml, line: 89
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 28
+msgid "Queue Reservation for Cancellation"
+msgstr ""
+#
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 91
 msgid "Recovered/Rescued Booking"
 msgstr ""
@@ -6731,6 +6623,43 @@ msgstr ""
 msgid "This is an automated reminder. If the payment has already been made, please disregard this message."
 msgstr ""
 #
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 29
+msgid "Pending Review - Fraud"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 30
+msgid "Recovered Booking"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 54
+msgid "Payment Sent"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/_report_table.phtml, line: 56
+msgid "Payment Refund"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 15
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 17
+msgid "due in the next 4 days"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 16
+msgid "Supplier Payments report"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 27
+msgid "Travel Date"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 28
+msgid "Payment Date"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/payments.phtml, line: 29
+msgid "Payment Location"
+msgstr ""
+#
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 117
 msgid "Thank you for your order. Unfortunately, the airline did not accept your credit card as the form of payment for the tickets. Please click below to update your payment information."
 msgstr ""
@@ -6796,12 +6725,12 @@ msgstr ""
 msgid "Please review reservation."
 msgstr ""
 #
-# File: console/src/Xml/Command/DeadlineAlerts.php, line: 567
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 580
 #, php-format
 msgid "Payment pending: reservation #%s is under cancellation penalty"
 msgstr ""
 #
-# File: console/src/Xml/Command/DeadlineAlerts.php, line: 569
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 582
 #, php-format
 msgid "Payment pending: reservation #%s enters cancellation penalty on %s"
 msgstr ""
