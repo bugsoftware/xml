@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 14:58-0500\n"
+"POT-Creation-Date: 2026-12-05 02:49-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -6796,12 +6796,12 @@ msgstr ""
 msgid "Please review reservation."
 msgstr ""
 #
-# File: console/src/Xml/Command/DeadlineAlerts.php, line: 534
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 567
 #, php-format
 msgid "Payment pending: reservation #%s is under cancellation penalty"
 msgstr ""
 #
-# File: console/src/Xml/Command/DeadlineAlerts.php, line: 536
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 569
 #, php-format
 msgid "Payment pending: reservation #%s enters cancellation penalty on %s"
 msgstr ""
