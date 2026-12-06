@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 06:27-0500\n"
+"POT-Creation-Date: 2026-12-06 12:26-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -438,6 +438,7 @@ msgstr ""
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 837
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 980
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 65
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 75
 # File: console/src/Xml/Command/Tourico/CreateCar.php, line: 320
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 354
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 748
@@ -3251,6 +3252,8 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/cruises/index.phtml, line: 156
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 497
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 710
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 95
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 111
 msgid "Departure"
 msgstr ""
 #
@@ -3517,6 +3520,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 32
 # File: console/src/Xml/Command/Templates/checkintransfers.phtml, line: 34
 # File: console/src/Xml/Command/Templates/payments.phtml, line: 32
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 121
 msgid "Payment"
 msgstr ""
 #
@@ -3548,6 +3552,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 1070
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 106
 # File: console/src/Xml/Command/Templates/payments.phtml, line: 35
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 124
 msgid "Total"
 msgstr ""
 #
@@ -4364,6 +4369,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 43
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 120
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 138
 msgid "Agent"
 msgstr ""
 #
@@ -5202,6 +5208,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 559
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 712
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 114
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 132
 msgid "Passenger"
 msgstr ""
 #
@@ -6539,6 +6546,7 @@ msgid "This reservation is now under cancellation penalty"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 36
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 39
 msgid "Last day"
 msgstr ""
 #
@@ -6550,29 +6558,35 @@ msgid "Cancellation charges start on %s"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 39
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 41
 msgid "1 day left"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 42
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 43
 #, php-format
 msgid "%s days left"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 51
 #, php-format
 msgid "Dear %s,"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 51
 msgid "Dear agent,"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 55
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 65
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 121
 msgid "Payment pending"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 63
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 73
 msgid "TEST - sent from the console, the agent did not receive this message."
 msgstr ""
 #
@@ -6660,6 +6674,90 @@ msgstr ""
 msgid "Payment Location"
 msgstr ""
 #
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 30
+msgid "Not ticketed"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 31
+msgid "The tickets have not been issued yet"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 37
+msgid "Expired"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 46
+msgid "The ticketing time limit has passed"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 46
+#, php-format
+msgid "Ticket by %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 48
+#, php-format
+msgid "The flight departs on %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 65
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 75
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 886
+msgid "Ticket pending"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 79
+msgid "Internal copy of the notice sent to the agent: the PNR below has not been ticketed."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 82
+#, php-format
+msgid "The PNR %s of reservation #%s has not been ticketed yet."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 84
+#, php-format
+msgid "The ticketing time limit set by the airline (%s) has passed. The airline may cancel the reservation at any time."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 86
+#, php-format
+msgid "The airline set %s as the last day to issue the tickets. If they are not issued by then, the airline can cancel the reservation and the fare is no longer guaranteed."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 88
+msgid "An unticketed reservation can be cancelled by the airline and its fare is not guaranteed until the tickets are issued."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 90
+msgid "Please issue the tickets, or complete the payment so they can be issued, as soon as possible."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 95
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 114
+msgid "Ticketing time limit"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 106
+msgid "Flights"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 116
+msgid "Ticketing status"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 118
+msgid "Last error"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 150
+msgid "View reservation"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 152
+msgid "This is an automated reminder. If the tickets have already been issued, please disregard this message."
+msgstr ""
+#
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 117
 msgid "Thank you for your order. Unfortunately, the airline did not accept your credit card as the form of payment for the tickets. Please click below to update your payment information."
 msgstr ""
@@ -6733,6 +6831,41 @@ msgstr ""
 # File: console/src/Xml/Command/DeadlineAlerts.php, line: 582
 #, php-format
 msgid "Payment pending: reservation #%s enters cancellation penalty on %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 784
+#, php-format
+msgid "PNR %s not ticketed: the ticketing time limit has passed (reservation #%s)"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 786
+#, php-format
+msgid "PNR %s not ticketed: it must be ticketed by %s (reservation #%s)"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 788
+#, php-format
+msgid "PNR %s not ticketed: the flight departs on %s (reservation #%s)"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 790
+#, php-format
+msgid "PNR %s has not been ticketed yet (reservation #%s)"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 797
+#, php-format
+msgid "PNR %s: the ticketing time limit has passed. The airline may cancel it at any time."
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 797
+#, php-format
+msgid "PNR %s must be ticketed by %s or the airline may cancel it."
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 799
+#, php-format
+msgid "PNR %s has not been ticketed yet. The airline may cancel it if it is not ticketed in time."
 msgstr ""
 #
 # File: console/vendor/sendgrid/php-http-client/test/unit/ClientTest.php, line: 41
@@ -8126,11 +8259,11 @@ msgstr ""
 msgid "Login - One Time Password(OTP)"
 msgstr ""
 #
-# File: src/App/Action/AgentsRegisterAction.php, line: 858
+# File: src/App/Action/AgentsRegisterAction.php, line: 868
 msgid "Notification of New Sub-Agent Creation"
 msgstr ""
 #
-# File: src/App/Action/AgentsRegisterAction.php, line: 904
+# File: src/App/Action/AgentsRegisterAction.php, line: 914
 msgid "Thank You for Registering as a Travel Agent"
 msgstr ""
 #
