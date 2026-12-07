@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 03:18-0500\n"
+"POT-Creation-Date: 2026-12-07 07:56-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2441,7 +2441,7 @@ msgid "Please confirm the receipt of the payment and update the reservation stat
 msgstr ""
 #
 # File: console/src/Xml/Command/RoomsXML/CancelHotel.php, line: 239
-# File: src/App/Action/ActivitiesV3Support.php, line: 782
+# File: src/App/Action/ActivitiesV3Support.php, line: 780
 # File: src/App/Action/Agoda/HotelParallelParse.php, line: 433
 # File: src/App/Action/Agoda/SearchHotels.php, line: 697
 # File: src/App/Action/AvisBudget/SearchCars.old.php, line: 515
@@ -5330,7 +5330,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 886
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1980
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 338
-# File: src/App/Action/ActivitiesV3Support.php, line: 772
+# File: src/App/Action/ActivitiesV3Support.php, line: 770
 # File: src/App/Action/Agoda/HotelParallelParse.php, line: 295
 # File: src/App/Action/Agoda/SearchHotels.php, line: 559
 # File: src/App/Action/Avoris/HotelParallelParse.php, line: 45
@@ -7702,7 +7702,7 @@ msgstr ""
 msgid "This is a non refundable booking."
 msgstr ""
 #
-# File: src/App/Action/ActivitiesV3Support.php, line: 782
+# File: src/App/Action/ActivitiesV3Support.php, line: 780
 # File: src/App/Action/Agoda/HotelParallelParse.php, line: 406
 # File: src/App/Action/Agoda/HotelParallelParse.php, line: 433
 # File: src/App/Action/Agoda/SearchHotels.php, line: 670
@@ -7808,7 +7808,7 @@ msgstr ""
 msgid "will incur in"
 msgstr ""
 #
-# File: src/App/Action/ActivitiesV3Support.php, line: 782
+# File: src/App/Action/ActivitiesV3Support.php, line: 780
 # File: src/App/Action/Agoda/HotelParallelParse.php, line: 406
 # File: src/App/Action/Agoda/HotelParallelParse.php, line: 433
 # File: src/App/Action/Agoda/SearchHotels.php, line: 670
