@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 08:53-0500\n"
+"POT-Creation-Date: 2026-12-08 03:47-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -923,7 +923,7 @@ msgid "Cancellation Exception Error"
 msgstr ""
 #
 # File: console/src/Xml/Command/Costa/CreateCruise.php, line: 921
-# File: console/src/Xml/Command/MSC/CreateCruise.php, line: 1581
+# File: console/src/Xml/Command/MSC/CreateCruise.php, line: 1592
 # File: console/src/Xml/Command/RCCL/CreateCruise.php, line: 1724
 msgid "Action Required: New cruise reservation received – review required"
 msgstr ""
@@ -1671,28 +1671,6 @@ msgstr ""
 msgid "Customers Credit Card Number is Available"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7443
-# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7555
-# File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7752
-# File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7864
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2652
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2751
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4579
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4678
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4762
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4861
-# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2456
-# File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7672
-# File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7784
-# File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2477
-# File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2691
-# File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3508
-# File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3722
-# File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2697
-# File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2915
-msgid "Invoice has been created"
-msgstr ""
-#
 # File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7444
 # File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7556
 # File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7753
@@ -1704,9 +1682,6 @@ msgstr ""
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4763
 # File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4862
 # File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2457
-# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2570
-# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2684
-# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2798
 # File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7673
 # File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7785
 # File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2478
@@ -1715,44 +1690,69 @@ msgstr ""
 # File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3723
 # File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2698
 # File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2916
+msgid "Invoice has been created"
+msgstr ""
+#
+# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7445
+# File: console/src/Xml/Command/Globalware/invoice_air.php, line: 7557
+# File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7754
+# File: console/src/Xml/Command/Globalware/invoice_gw_85.php, line: 7866
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2654
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2753
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4581
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4680
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4764
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4863
+# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2458
+# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2571
+# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2685
+# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2799
+# File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7674
+# File: console/src/Xml/Command/Globalware/invoice_update.php, line: 7786
+# File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2479
+# File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2693
+# File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3510
+# File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3724
+# File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2699
+# File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2917
 msgid "View Reservation"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2492
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4412
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4591
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_cb.php, line: 2081
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new.php, line: 2493
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_2.php, line: 4413
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 4592
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_cb.php, line: 2082
 # File: console/src/Xml/Command/Travelport/sendtoaccounting.php, line: 800
 # File: console/src/Xml/Senju/Invoicer.php, line: 407
 msgid "Invoice Generated in Globalware - Reservation Confirmation"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 322
-# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission.php, line: 239
-# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission_gw5.php, line: 223
+# File: console/src/Xml/Command/Globalware/invoice_gw_85_new_3.php, line: 323
+# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission.php, line: 240
+# File: console/src/Xml/Command/Globalware/invoice_upload_cruises_commission_gw5.php, line: 224
 msgid "Action Required: Assign Branch in Agent Profile for Invoice Upload"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2569
-# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2683
+# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2570
+# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2684
 msgid "Exception Error - Unable to create invoice"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2797
+# File: console/src/Xml/Command/Globalware/invoice_senju.php, line: 2798
 msgid "Invalid invoice creation - URGENT - No valid account id"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2612
-# File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2832
+# File: console/src/Xml/Command/Globalware/invoice_upload_affirm.php, line: 2613
+# File: console/src/Xml/Command/Globalware/invoice_upload_sfee.php, line: 2833
 msgid "Invoice Generated in Globalware - Reservation Confirmation - SFEE"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3643
+# File: console/src/Xml/Command/Globalware/invoice_upload_insurance.php, line: 3644
 msgid "Invoice Generated in Globalware - Reservation Confirmation - Insurance"
 msgstr ""
 #
-# File: console/src/Xml/Command/Globalware/shared_cruises.php, line: 151
-# File: console/src/Xml/Command/Globalware/shared_cruises_senju.php, line: 161
+# File: console/src/Xml/Command/Globalware/shared_cruises.php, line: 152
+# File: console/src/Xml/Command/Globalware/shared_cruises_senju.php, line: 162
 # File: console/src/Xml/Senju/Invoicer.php, line: 447
 msgid "Action Required: Invoice Upload Pending – Cruise reservation must be reviewed before invoice issuance; the invoice will remain on hold until approved by the cruises department"
 msgstr ""
