@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 10:43-0500\n"
+"POT-Creation-Date: 2026-12-09 12:04-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -249,7 +249,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 9675
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 9676
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 9679
-# File: console/src/Xml/Command/Reservations.php, line: 3390
+# File: console/src/Xml/Command/Reservations.php, line: 3398
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 402
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 395
 # File: console/src/Xml/Command/Riu/CreateHotel.php, line: 396
@@ -368,7 +368,7 @@ msgstr ""
 # File: console/src/Xml/Command/Coming2/CreateHotel.php, line: 394
 # File: console/src/Xml/Command/Coming2/CreateHotel.php, line: 471
 # File: console/src/Xml/Command/CreditCardProcessing/authorizenet.php, line: 1084
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8681
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8683
 # File: console/src/Xml/Command/DOTW/CancelHotel.php, line: 267
 # File: console/src/Xml/Command/DOTW/CancelHotel.php, line: 629
 # File: console/src/Xml/Command/DOTW/CreateHotel.php, line: 532
@@ -493,8 +493,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3298
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5315
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10530
-# File: console/src/Xml/Command/Reservations.php, line: 3099
-# File: console/src/Xml/Command/Reservations.php, line: 3250
+# File: console/src/Xml/Command/Reservations.php, line: 3107
+# File: console/src/Xml/Command/Reservations.php, line: 3258
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 481
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 165
 # File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2008
@@ -513,8 +513,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3037
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3300
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 10532
-# File: console/src/Xml/Command/Reservations.php, line: 3101
-# File: console/src/Xml/Command/Reservations.php, line: 3252
+# File: console/src/Xml/Command/Reservations.php, line: 3109
+# File: console/src/Xml/Command/Reservations.php, line: 3260
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 167
 # File: console/src/Xml/Command/Reservations_VouchersTicketing.php, line: 2010
 # File: console/src/Xml/Command/Sabre/CreateAir.php, line: 704
@@ -1310,16 +1310,16 @@ msgstr ""
 msgid "Authorize.net Credit Card Processing"
 msgstr ""
 #
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 3679
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 7408
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 3680
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 7410
 msgid "Assistance Required: Pending Reservation Review"
 msgstr ""
 #
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8666
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8668
 msgid "A CyberSource transaction has been initiated for reservation #"
 msgstr ""
 #
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8681
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8683
 msgid "Cybersource Credit Card Processing"
 msgstr ""
 #
@@ -1862,9 +1862,9 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5220
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5222
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5224
-# File: console/src/Xml/Command/Reservations.php, line: 3372
-# File: console/src/Xml/Command/Reservations.php, line: 3374
-# File: console/src/Xml/Command/Reservations.php, line: 3376
+# File: console/src/Xml/Command/Reservations.php, line: 3380
+# File: console/src/Xml/Command/Reservations.php, line: 3382
+# File: console/src/Xml/Command/Reservations.php, line: 3384
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 384
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 386
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 388
@@ -1875,7 +1875,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3158
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5226
-# File: console/src/Xml/Command/Reservations.php, line: 3378
+# File: console/src/Xml/Command/Reservations.php, line: 3386
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 390
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 80
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 92
@@ -1885,7 +1885,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3160
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5228
-# File: console/src/Xml/Command/Reservations.php, line: 3380
+# File: console/src/Xml/Command/Reservations.php, line: 3388
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 392
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 81
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 20
@@ -1894,7 +1894,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3162
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5230
-# File: console/src/Xml/Command/Reservations.php, line: 3382
+# File: console/src/Xml/Command/Reservations.php, line: 3390
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 394
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 82
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 21
@@ -1903,7 +1903,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3164
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5232
-# File: console/src/Xml/Command/Reservations.php, line: 3384
+# File: console/src/Xml/Command/Reservations.php, line: 3392
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 396
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 83
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 22
@@ -1912,7 +1912,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3166
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5234
-# File: console/src/Xml/Command/Reservations.php, line: 3386
+# File: console/src/Xml/Command/Reservations.php, line: 3394
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 398
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 84
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 23
@@ -1921,7 +1921,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3168
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5236
-# File: console/src/Xml/Command/Reservations.php, line: 3388
+# File: console/src/Xml/Command/Reservations.php, line: 3396
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 400
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 85
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 24
@@ -1932,8 +1932,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3203
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5240
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5271
-# File: console/src/Xml/Command/Reservations.php, line: 3392
-# File: console/src/Xml/Command/Reservations.php, line: 3423
+# File: console/src/Xml/Command/Reservations.php, line: 3400
+# File: console/src/Xml/Command/Reservations.php, line: 3431
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 404
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 435
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 87
@@ -1944,7 +1944,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3174
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5242
-# File: console/src/Xml/Command/Reservations.php, line: 3394
+# File: console/src/Xml/Command/Reservations.php, line: 3402
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 406
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 88
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 27
@@ -1953,7 +1953,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3176
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5244
-# File: console/src/Xml/Command/Reservations.php, line: 3396
+# File: console/src/Xml/Command/Reservations.php, line: 3404
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 408
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 95
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 31
@@ -1964,8 +1964,8 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3183
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5249
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5251
-# File: console/src/Xml/Command/Reservations.php, line: 3401
-# File: console/src/Xml/Command/Reservations.php, line: 3403
+# File: console/src/Xml/Command/Reservations.php, line: 3409
+# File: console/src/Xml/Command/Reservations.php, line: 3411
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 413
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 415
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 34
@@ -1977,7 +1977,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3185
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5253
-# File: console/src/Xml/Command/Reservations.php, line: 3405
+# File: console/src/Xml/Command/Reservations.php, line: 3413
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 417
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 36
 msgid "Payment Received"
@@ -1985,7 +1985,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3187
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5255
-# File: console/src/Xml/Command/Reservations.php, line: 3407
+# File: console/src/Xml/Command/Reservations.php, line: 3415
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 419
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 37
 msgid "Payment Refunded"
@@ -1993,7 +1993,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3189
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5257
-# File: console/src/Xml/Command/Reservations.php, line: 3409
+# File: console/src/Xml/Command/Reservations.php, line: 3417
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 421
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 38
 msgid "Chargeback"
@@ -2001,7 +2001,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3191
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5259
-# File: console/src/Xml/Command/Reservations.php, line: 3411
+# File: console/src/Xml/Command/Reservations.php, line: 3419
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 423
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 39
 msgid "Payment On Hold"
@@ -2009,7 +2009,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3193
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5261
-# File: console/src/Xml/Command/Reservations.php, line: 3413
+# File: console/src/Xml/Command/Reservations.php, line: 3421
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 425
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 40
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 57
@@ -2018,7 +2018,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3195
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5263
-# File: console/src/Xml/Command/Reservations.php, line: 3415
+# File: console/src/Xml/Command/Reservations.php, line: 3423
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 427
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 41
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 55
@@ -2027,7 +2027,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3197
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5265
-# File: console/src/Xml/Command/Reservations.php, line: 3417
+# File: console/src/Xml/Command/Reservations.php, line: 3425
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 429
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 42
 msgid "Awaiting Capture"
@@ -2035,7 +2035,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3199
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5267
-# File: console/src/Xml/Command/Reservations.php, line: 3419
+# File: console/src/Xml/Command/Reservations.php, line: 3427
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 431
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 43
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 58
@@ -2044,7 +2044,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3201
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5269
-# File: console/src/Xml/Command/Reservations.php, line: 3421
+# File: console/src/Xml/Command/Reservations.php, line: 3429
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 433
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 44
 msgid "Exception Payment Status"
@@ -2052,7 +2052,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3205
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5273
-# File: console/src/Xml/Command/Reservations.php, line: 3425
+# File: console/src/Xml/Command/Reservations.php, line: 3433
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 437
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 46
 msgid "Payment Failed"
@@ -2060,27 +2060,27 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3207
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5275
-# File: console/src/Xml/Command/Reservations.php, line: 3427
+# File: console/src/Xml/Command/Reservations.php, line: 3435
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 439
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 47
 msgid "Queue Payment for Processing"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3209
-# File: console/src/Xml/Command/Reservations.php, line: 3429
+# File: console/src/Xml/Command/Reservations.php, line: 3437
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 48
 msgid "GDS Payment"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3211
-# File: console/src/Xml/Command/Reservations.php, line: 3431
+# File: console/src/Xml/Command/Reservations.php, line: 3439
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 90
 msgid "Pending Review"
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 3213
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5277
-# File: console/src/Xml/Command/Reservations.php, line: 3433
+# File: console/src/Xml/Command/Reservations.php, line: 3441
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 441
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 49
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 59
