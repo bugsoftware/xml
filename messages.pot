@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 02:36-0500\n"
+"POT-Creation-Date: 2026-12-10 06:50-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -211,12 +211,12 @@ msgstr ""
 # File: console/src/Xml/Command/Ocean/CreateHotel.php, line: 370
 # File: console/src/Xml/Command/Ocean/CreateHotel.php, line: 371
 # File: console/src/Xml/Command/Ocean/CreateHotel.php, line: 374
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2395
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2396
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2399
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3325
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3326
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3329
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2401
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2402
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2405
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3331
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3332
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3335
 # File: console/src/Xml/Command/Palladium/CreateHotel.php, line: 315
 # File: console/src/Xml/Command/Palladium/CreateHotel.php, line: 316
 # File: console/src/Xml/Command/Palladium/CreateHotel.php, line: 319
@@ -407,8 +407,8 @@ msgstr ""
 # File: console/src/Xml/Command/NexusTours/CreateHotel.php, line: 634
 # File: console/src/Xml/Command/Ocean/CreateHotel.php, line: 297
 # File: console/src/Xml/Command/Ocean/CreateHotel.php, line: 374
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2399
-# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3329
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 2405
+# File: console/src/Xml/Command/Omnibees/CreateHotel.php, line: 3335
 # File: console/src/Xml/Command/Palladium/CreateHotel.php, line: 244
 # File: console/src/Xml/Command/Palladium/CreateHotel.php, line: 319
 # File: console/src/Xml/Command/Palladium/CreateHotel.php, line: 396
@@ -6115,10 +6115,10 @@ msgstr ""
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 403
 # File: src/App/Action/DOTW/SearchHotels.php, line: 802
 # File: src/App/Action/DOTW/SearchHotelsMulti.php, line: 679
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1424
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1392
-# File: src/App/Action/Omnibees/SearchHotels.php, line: 1650
-# File: src/App/Action/Omnibees/SearchHotelsMulti.php, line: 1517
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1430
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1398
+# File: src/App/Action/Omnibees/SearchHotels.php, line: 1653
+# File: src/App/Action/Omnibees/SearchHotelsMulti.php, line: 1526
 # File: src/App/Action/Priceline/Hotel.php, line: 275
 # File: src/App/Action/Priceline/HotelParallelParse.php, line: 357
 # File: src/App/Action/Priceline/HotelParallelParse.php, line: 359
@@ -7658,10 +7658,10 @@ msgstr ""
 # File: src/App/Action/Lotsofhotels/HotelParallelParse.php, line: 307
 # File: src/App/Action/Nuitee/SearchHotels.php, line: 669
 # File: src/App/Action/Nuitee/SearchHotels.php, line: 670
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1451
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1452
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1419
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1420
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1457
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1458
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1425
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1426
 # File: src/App/Action/Omnibees/MultiPolicies.php, line: 152
 # File: src/App/Action/Omnibees/MultiPolicies.php, line: 153
 # File: src/App/Action/Palladium/HotelParallelParse.php, line: 235
@@ -8874,10 +8874,10 @@ msgstr ""
 # File: src/App/Action/Iberostar/HotelParallelParse.php, line: 208
 # File: src/App/Action/Ocean/HotelParallelParse.php, line: 133
 # File: src/App/Action/Ocean/HotelParallelParse.php, line: 135
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1377
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1379
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1348
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1350
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1383
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1385
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1354
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1356
 # File: src/App/Action/Palladium/HotelParallelParse.php, line: 150
 # File: src/App/Action/Palladium/HotelParallelParse.php, line: 152
 # File: src/App/Action/Riu/HotelParallelParse.php, line: 277
@@ -9029,10 +9029,10 @@ msgstr ""
 # File: src/App/Action/InfiniteHotel/HotelParallelParse.php, line: 177
 # File: src/App/Action/InfiniteHotel/SearchHotels.php, line: 326
 # File: src/App/Action/InfiniteHotel/SearchHotels.php, line: 328
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1441
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1443
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1409
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1411
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1447
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1449
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1415
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1417
 # File: src/App/Action/RateHawk/SearchHotels.php, line: 389
 # File: src/App/Action/RateHawk/SearchHotels.php, line: 391
 # File: src/App/Action/Yalago/HotelParallelParse.php, line: 102
