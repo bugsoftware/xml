@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 12:11-0500\n"
+"POT-Creation-Date: 2026-12-10 13:23-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -6702,7 +6702,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 65
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 75
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 886
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 903
 msgid "Ticket pending"
 msgstr ""
 #
@@ -6833,39 +6833,57 @@ msgstr ""
 msgid "Payment pending: reservation #%s enters cancellation penalty on %s"
 msgstr ""
 #
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 784
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 801
 #, php-format
 msgid "PNR %s not ticketed: the ticketing time limit has passed (reservation #%s)"
 msgstr ""
 #
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 786
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 803
 #, php-format
 msgid "PNR %s not ticketed: it must be ticketed by %s (reservation #%s)"
 msgstr ""
 #
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 788
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 805
 #, php-format
 msgid "PNR %s not ticketed: the flight departs on %s (reservation #%s)"
 msgstr ""
 #
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 790
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 807
 #, php-format
 msgid "PNR %s has not been ticketed yet (reservation #%s)"
 msgstr ""
 #
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 797
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 814
 #, php-format
 msgid "PNR %s: the ticketing time limit has passed. The airline may cancel it at any time."
 msgstr ""
 #
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 797
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 814
 #, php-format
 msgid "PNR %s must be ticketed by %s or the airline may cancel it."
 msgstr ""
 #
-# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 799
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 816
 #, php-format
 msgid "PNR %s has not been ticketed yet. The airline may cancel it if it is not ticketed in time."
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 959
+#, php-format
+msgid "%s (already passed)"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 961
+#, php-format
+msgid "before the flight departs on %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 963
+msgid "as soon as possible"
+msgstr ""
+#
+# File: console/src/Xml/Command/TicketPendingAlerts.php, line: 970
+msgid "agent"
 msgstr ""
 #
 # File: console/vendor/sendgrid/php-http-client/test/unit/ClientTest.php, line: 41
