@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 19:02-0500\n"
+"POT-Creation-Date: 2026-12-11 03:31-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -981,8 +981,8 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_sfee.phtml, line: 20
 # File: console/src/Xml/Command/Templates/notification_twilio.phtml, line: 20
 # File: src/App/Action/AgentsCreateTokenAction.php, line: 488
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 534
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 801
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 540
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 810
 # File: tmp/backup-20261203/message.phtml, line: 252
 msgid "Dear"
 msgstr ""
@@ -1021,8 +1021,8 @@ msgstr ""
 # File: console/src/Xml/Command/Costamar/clickandbook_fails.php, line: 585
 # File: console/src/Xml/Command/Costamar/clickandbook_fails.php, line: 627
 # File: src/App/Action/AgentsCreateTokenAction.php, line: 488
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 536
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 803
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 542
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 812
 msgid "Thanks"
 msgstr ""
 #
@@ -1842,7 +1842,7 @@ msgstr ""
 msgid "unsubscribe"
 msgstr ""
 #
-# File: console/src/Xml/Command/Newsletter/sendcustomer.php, line: 456
+# File: console/src/Xml/Command/Newsletter/sendcustomer.php, line: 459
 msgid "Update Profile"
 msgstr ""
 #
@@ -2959,67 +2959,67 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3075
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2842
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2971
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2975
 msgid "English"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3078
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2845
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2974
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2978
 msgid "Spanish"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3081
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2848
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2977
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2981
 msgid "Italian"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3084
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2851
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2980
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2984
 msgid "Portuguese"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3087
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2854
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2983
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2987
 msgid "German"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3090
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2857
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2986
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2990
 msgid "Japanese"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3093
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2860
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2989
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2993
 msgid "Korean"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3096
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2863
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2992
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2996
 msgid "Russian"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3099
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2866
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2995
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 2999
 msgid "Chinese"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3104
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2871
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 3000
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 3004
 msgid "Audio"
 msgstr ""
 #
 # File: console/src/Xml/Command/Shared/Sendemailv2.php, line: 3107
 # File: console/src/Xml/Command/Sendvoucher.php, line: 2874
-# File: src/App/Action/BookingGenerateVoucherAction.php, line: 3003
+# File: src/App/Action/BookingGenerateVoucherAction.php, line: 3007
 msgid "Guide"
 msgstr ""
 #
@@ -4936,8 +4936,8 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 117
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 118
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 119
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 518
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 785
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 524
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 794
 msgid "Ms"
 msgstr ""
 #
@@ -4968,8 +4968,8 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 117
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 118
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 119
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 515
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 782
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 521
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 791
 msgid "Mr"
 msgstr ""
 #
@@ -6377,8 +6377,8 @@ msgid "Activity details"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 694
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 537
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 804
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 543
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 813
 msgid "by"
 msgstr ""
 #
@@ -8749,7 +8749,7 @@ msgstr ""
 msgid "I am pleased to inform you that the airline ticket for your client's upcoming trip has been successfully issued."
 msgstr ""
 #
-# File: src/App/Action/AirportsAction.php, line: 133
+# File: src/App/Action/AirportsAction.php, line: 141
 msgid "All Airports"
 msgstr ""
 #
@@ -9162,79 +9162,79 @@ msgstr ""
 msgid "No-show means failing to check in without canceling in advance."
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 521
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 788
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 527
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 797
 msgid "Mrs"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 524
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 791
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 530
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 800
 msgid "Miss"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 527
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 794
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 533
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 803
 msgid "Dr"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 530
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 797
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 536
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 806
 msgid "Rev"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 534
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 540
 msgid "Thank you for updating your profile. Here is your gift voucher. You can redeem the promotion code at checkout."
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 535
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 541
 msgid "How do I use my voucher?"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 536
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 542
 msgid "With this voucher, you're able to get a discount when you purchase services through our online website. Purchase a service that's applicable for a voucher discount from our online website. Check out and enter your voucher code into the field Promotional code and hit 'Apply code'"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 537
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 804
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 543
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 813
 msgid "This system email was sent to"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 537
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 804
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 543
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 813
 msgid "regarding your"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 537
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 804
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 543
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 813
 msgid "account"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 539
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 545
 msgid "Your Gift Card"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 801
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 806
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 810
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 815
 msgid "Verify your email"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 801
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 810
 msgid "To update your account profile, please verify your email address."
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 801
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 810
 msgid "Verify Your Email"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 802
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 811
 msgid "Or, copy and past the following URL into your browser:"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 803
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 812
 msgid "Once you verify your account we will issue a"
 msgstr ""
 #
-# File: src/App/Action/CustomersProfileUpdateAction.php, line: 803
+# File: src/App/Action/CustomersProfileUpdateAction.php, line: 812
 msgid "discount gift card that can be used on selected packages"
 msgstr ""
 #
