@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 08:41-0500\n"
+"POT-Creation-Date: 2026-12-14 11:34-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2490,11 +2490,11 @@ msgstr ""
 # File: src/App/Action/DOTW/Policies.php, line: 713
 # File: src/App/Action/DOTW/SearchHotels.php, line: 901
 # File: src/App/Action/DOTW/SearchHotels.php, line: 902
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 81
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 82
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 85
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 86
-# File: src/App/Action/DerbySoft/SearchHotels.php, line: 133
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 91
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 92
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 95
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 96
+# File: src/App/Action/DerbySoft/SearchHotels.php, line: 142
 # File: src/App/Action/EuropaMundo/Policies.php, line: 132
 # File: src/App/Action/EuropaMundo/Tour.php, line: 460
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 87
@@ -7747,11 +7747,11 @@ msgstr ""
 # File: src/App/Action/COSMOBEDS/Policies.php, line: 251
 # File: src/App/Action/COSMOBEDS/SearchHotels.php, line: 180
 # File: src/App/Action/COSMOBEDS/SearchHotels.php, line: 181
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 81
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 82
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 85
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 86
-# File: src/App/Action/DerbySoft/SearchHotels.php, line: 133
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 91
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 92
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 95
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 96
+# File: src/App/Action/DerbySoft/SearchHotels.php, line: 142
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 87
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 113
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 134
@@ -7853,11 +7853,11 @@ msgstr ""
 # File: src/App/Action/COSMOBEDS/Policies.php, line: 251
 # File: src/App/Action/COSMOBEDS/SearchHotels.php, line: 180
 # File: src/App/Action/COSMOBEDS/SearchHotels.php, line: 181
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 81
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 82
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 85
-# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 86
-# File: src/App/Action/DerbySoft/SearchHotels.php, line: 133
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 91
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 92
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 95
+# File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 96
+# File: src/App/Action/DerbySoft/SearchHotels.php, line: 142
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 87
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 113
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 134
@@ -8314,7 +8314,7 @@ msgstr ""
 # File: src/App/Action/DOTW/Policies.php, line: 886
 # File: src/App/Action/DOTW/Policies.php, line: 887
 # File: src/App/Action/DerbySoft/HotelParallelParse.php, line: 30
-# File: src/App/Action/DerbySoft/Policies.php, line: 135
+# File: src/App/Action/DerbySoft/Policies.php, line: 145
 # File: src/App/Action/DerbySoft/SearchHotels.php, line: 76
 # File: src/App/Action/EbookingCenter/HotelParallelParse.php, line: 171
 # File: src/App/Action/EbookingCenter/HotelParallelParse.php, line: 172
@@ -9239,6 +9239,7 @@ msgid "discount gift card that can be used on selected packages"
 msgstr ""
 #
 # File: src/App/Action/DerbySoft/Policies.php, line: 95
+# File: src/App/Action/DerbySoft/Policies.php, line: 102
 msgid "The selected room is no longer available."
 msgstr ""
 #
