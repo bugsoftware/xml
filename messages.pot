@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 12:20-0500\n"
+"POT-Creation-Date: 2026-12-15 14:58-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -336,9 +336,9 @@ msgstr ""
 # File: console/src/Xml/Command/W2M/CreateHotel.php, line: 693
 # File: console/src/Xml/Command/W2M/CreateHotel.php, line: 694
 # File: console/src/Xml/Command/W2M/CreateHotel.php, line: 697
-# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 438
-# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 439
-# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 442
+# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 457
+# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 458
+# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 461
 msgid "Exception Error"
 msgstr ""
 #
@@ -439,6 +439,7 @@ msgstr ""
 # File: console/src/Xml/Command/TBOCUG/CreateHotel.php, line: 980
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 65
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 75
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 52
 # File: console/src/Xml/Command/Tourico/CreateCar.php, line: 320
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 354
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 748
@@ -450,7 +451,7 @@ msgstr ""
 # File: console/src/Xml/Command/VivaWyndham/CreateHotel.php, line: 375
 # File: console/src/Xml/Command/W2M/CreateHotel.php, line: 376
 # File: console/src/Xml/Command/W2M/CreateHotel.php, line: 697
-# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 442
+# File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 461
 msgid "Reservation"
 msgstr ""
 #
@@ -2517,10 +2518,10 @@ msgstr ""
 # File: src/App/Action/HotelTrader/SearchHotels.php, line: 151
 # File: src/App/Action/HotelTrader/SearchHotelsV2.php, line: 253
 # File: src/App/Action/HotelTrader/SearchHotelsV2.php, line: 254
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 529
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 530
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 900
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 901
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 534
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 535
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 910
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 911
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 205
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 206
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 228
@@ -2606,10 +2607,10 @@ msgid "Cancel on or after"
 msgstr ""
 #
 # File: console/src/Xml/Command/RoomsXML/CancelHotel.php, line: 245
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 529
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 530
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 900
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 901
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 534
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 535
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 910
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 911
 # File: src/App/Action/IBS/HotelParallelParse.php, line: 157
 # File: src/App/Action/IBS/HotelParallelParse.php, line: 158
 # File: src/App/Action/IBS/SearchHotels.php, line: 459
@@ -3216,6 +3217,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/cruises/index.phtml, line: 142
 # File: console/src/Xml/Command/Templates/reservation.phtml, line: 277
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 82
 msgid "Cabin"
 msgstr ""
 #
@@ -3272,6 +3274,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/cruises/index.phtml, line: 204
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 2602
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 50
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 76
 msgid "Cruise"
 msgstr ""
 #
@@ -3553,6 +3556,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 106
 # File: console/src/Xml/Command/Templates/payments.phtml, line: 35
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 124
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 90
 msgid "Total"
 msgstr ""
 #
@@ -4370,6 +4374,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_newsletters.phtml, line: 43
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 120
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 138
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 104
 msgid "Agent"
 msgstr ""
 #
@@ -5209,6 +5214,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 712
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 114
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 132
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 98
 msgid "Passenger"
 msgstr ""
 #
@@ -5909,6 +5915,8 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 2732
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 180
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 69
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 86
 msgid "Deposit"
 msgstr ""
 #
@@ -6547,6 +6555,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 36
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 39
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 25
 msgid "Last day"
 msgstr ""
 #
@@ -6559,23 +6568,27 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 39
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 41
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 27
 msgid "1 day left"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 42
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 43
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 29
 #, php-format
 msgid "%s days left"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 51
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 32
 #, php-format
 msgid "Dear %s,"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 51
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 32
 msgid "Dear agent,"
 msgstr ""
 #
@@ -6587,6 +6600,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 63
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 73
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 50
 msgid "TEST - sent from the console, the agent did not receive this message."
 msgstr ""
 #
@@ -6630,10 +6644,12 @@ msgid "Check-out"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 132
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 116
 msgid "View reservation and pay"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 134
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 118
 msgid "This is an automated reminder. If the payment has already been made, please disregard this message."
 msgstr ""
 #
@@ -6758,6 +6774,46 @@ msgstr ""
 msgid "This is an automated reminder. If the tickets have already been issued, please disregard this message."
 msgstr ""
 #
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 31
+#, php-format
+msgid "The cabin is held until %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 42
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 52
+msgid "Deposit due"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 56
+msgid "Internal copy: this Costa booking is an option. Pay the deposit to Costa before it expires, or the cabin is released."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 59
+#, php-format
+msgid "Your cruise reservation #%s is held with the cruise line as an option until %s. The deposit has to be paid by that date: if it is not, the cruise line releases the cabin."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 60
+msgid "Please pay the deposit before that date."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 65
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 85
+msgid "Option expires"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 80
+msgid "Sailing"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 84
+msgid "Cruise line booking"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 88
+msgid "Balance due"
+msgstr ""
+#
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 117
 msgid "Thank you for your order. Unfortunately, the airline did not accept your credit card as the form of payment for the tickets. Please click below to update your payment information."
 msgstr ""
@@ -6823,12 +6879,17 @@ msgstr ""
 msgid "Please review reservation."
 msgstr ""
 #
-# File: console/src/Xml/Command/DeadlineAlerts.php, line: 580
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 1024
+#, php-format
+msgid "Deposit due: cruise reservation #%s is held until %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 1027
 #, php-format
 msgid "Payment pending: reservation #%s is under cancellation penalty"
 msgstr ""
 #
-# File: console/src/Xml/Command/DeadlineAlerts.php, line: 582
+# File: console/src/Xml/Command/DeadlineAlerts.php, line: 1029
 #, php-format
 msgid "Payment pending: reservation #%s enters cancellation penalty on %s"
 msgstr ""
@@ -9303,48 +9364,48 @@ msgstr ""
 #
 # File: src/App/Action/Direct/SearchTransfers.php, line: 473
 # File: src/App/Action/Direct/SearchTransfers.php, line: 823
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 590
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 956
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 595
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 966
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 797
 msgid "Private Transfer"
 msgstr ""
 #
 # File: src/App/Action/Direct/SearchTransfers.php, line: 475
 # File: src/App/Action/Direct/SearchTransfers.php, line: 825
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 592
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 958
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 597
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 968
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 799
 msgid "Bus Transfer"
 msgstr ""
 #
 # File: src/App/Action/Direct/SearchTransfers.php, line: 477
 # File: src/App/Action/Direct/SearchTransfers.php, line: 827
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 594
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 960
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 599
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 970
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 801
 msgid "Unknown Transfer"
 msgstr ""
 #
 # File: src/App/Action/Direct/SearchTransfers.php, line: 482
 # File: src/App/Action/Direct/SearchTransfers.php, line: 832
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 600
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 965
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 605
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 975
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 806
 msgid "Terminal to Terminal"
 msgstr ""
 #
 # File: src/App/Action/Direct/SearchTransfers.php, line: 484
 # File: src/App/Action/Direct/SearchTransfers.php, line: 834
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 602
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 967
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 607
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 977
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 808
 msgid "Transfer from pickup to destination"
 msgstr ""
 #
 # File: src/App/Action/Direct/SearchTransfers.php, line: 486
 # File: src/App/Action/Direct/SearchTransfers.php, line: 836
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 604
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 969
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 609
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 979
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 810
 msgid "Return transfer from the destination to the pickup"
 msgstr ""
