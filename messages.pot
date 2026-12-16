@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 09:00-0500\n"
+"POT-Creation-Date: 2026-12-16 12:04-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2520,8 +2520,8 @@ msgstr ""
 # File: src/App/Action/HotelTrader/SearchHotelsV2.php, line: 254
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 549
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 550
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 940
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 941
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 942
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 943
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 205
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 206
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 228
@@ -2609,8 +2609,8 @@ msgstr ""
 # File: console/src/Xml/Command/RoomsXML/CancelHotel.php, line: 245
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 549
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 550
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 940
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 941
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 942
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 943
 # File: src/App/Action/IBS/HotelParallelParse.php, line: 157
 # File: src/App/Action/IBS/HotelParallelParse.php, line: 158
 # File: src/App/Action/IBS/SearchHotels.php, line: 459
@@ -9365,7 +9365,7 @@ msgstr ""
 # File: src/App/Action/Direct/SearchTransfers.php, line: 473
 # File: src/App/Action/Direct/SearchTransfers.php, line: 823
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 610
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 996
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 998
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 797
 msgid "Private Transfer"
 msgstr ""
@@ -9373,7 +9373,7 @@ msgstr ""
 # File: src/App/Action/Direct/SearchTransfers.php, line: 475
 # File: src/App/Action/Direct/SearchTransfers.php, line: 825
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 612
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 998
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1000
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 799
 msgid "Bus Transfer"
 msgstr ""
@@ -9381,7 +9381,7 @@ msgstr ""
 # File: src/App/Action/Direct/SearchTransfers.php, line: 477
 # File: src/App/Action/Direct/SearchTransfers.php, line: 827
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 614
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1000
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1002
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 801
 msgid "Unknown Transfer"
 msgstr ""
@@ -9389,7 +9389,7 @@ msgstr ""
 # File: src/App/Action/Direct/SearchTransfers.php, line: 482
 # File: src/App/Action/Direct/SearchTransfers.php, line: 832
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 620
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1005
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1007
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 806
 msgid "Terminal to Terminal"
 msgstr ""
@@ -9397,7 +9397,7 @@ msgstr ""
 # File: src/App/Action/Direct/SearchTransfers.php, line: 484
 # File: src/App/Action/Direct/SearchTransfers.php, line: 834
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 622
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1007
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1009
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 808
 msgid "Transfer from pickup to destination"
 msgstr ""
@@ -9405,7 +9405,7 @@ msgstr ""
 # File: src/App/Action/Direct/SearchTransfers.php, line: 486
 # File: src/App/Action/Direct/SearchTransfers.php, line: 836
 # File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 624
-# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1009
+# File: src/App/Action/Hotelbeds/SearchTransfers.php, line: 1011
 # File: src/App/Action/Hotelbeds/SearchTransfersXML.php, line: 810
 msgid "Return transfer from the destination to the pickup"
 msgstr ""
