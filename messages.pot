@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 01:54-0500\n"
+"POT-Creation-Date: 2026-12-17 06:44-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -339,6 +339,9 @@ msgstr ""
 # File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 457
 # File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 458
 # File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 461
+# File: console/src/Xml/Command/Daytrip/CreateTransfer.php, line: 96
+# File: console/src/Xml/Command/Daytrip/CreateTransfer.php, line: 97
+# File: console/src/Xml/Command/Daytrip/CreateTransfer.php, line: 100
 msgid "Exception Error"
 msgstr ""
 #
@@ -452,6 +455,7 @@ msgstr ""
 # File: console/src/Xml/Command/W2M/CreateHotel.php, line: 376
 # File: console/src/Xml/Command/W2M/CreateHotel.php, line: 697
 # File: console/src/Xml/Command/WelcomePickups/CreateTransfer.php, line: 461
+# File: console/src/Xml/Command/Daytrip/CreateTransfer.php, line: 100
 msgid "Reservation"
 msgstr ""
 #
@@ -834,16 +838,16 @@ msgstr ""
 msgid "Status:"
 msgstr ""
 #
-# File: console/src/Xml/Command/Cancellations.php, line: 2179
+# File: console/src/Xml/Command/Cancellations.php, line: 2185
 msgid "Unable to detect deadline"
 msgstr ""
 #
-# File: console/src/Xml/Command/Cancellations.php, line: 2283
-# File: console/src/Xml/Command/Cancellations.php, line: 2328
-# File: console/src/Xml/Command/Cancellations.php, line: 2373
-# File: console/src/Xml/Command/Cancellations.php, line: 2418
-# File: console/src/Xml/Command/Cancellations.php, line: 2463
-# File: console/src/Xml/Command/Cancellations.php, line: 2512
+# File: console/src/Xml/Command/Cancellations.php, line: 2289
+# File: console/src/Xml/Command/Cancellations.php, line: 2334
+# File: console/src/Xml/Command/Cancellations.php, line: 2379
+# File: console/src/Xml/Command/Cancellations.php, line: 2424
+# File: console/src/Xml/Command/Cancellations.php, line: 2469
+# File: console/src/Xml/Command/Cancellations.php, line: 2518
 msgid "*PENDING* Payment Reservation"
 msgstr ""
 #
