@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 15:14-0500\n"
+"POT-Creation-Date: 2026-12-18 15:48-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -617,9 +617,9 @@ msgstr ""
 # File: src/App/Action/DidaTravel/Policies.php, line: 407
 # File: src/App/Action/DidaTravel/SearchHotels.php, line: 364
 # File: src/App/Action/DidaTravel/SearchHotels.php, line: 392
-# File: src/App/Action/Direct/HotelParallel.php, line: 138
-# File: src/App/Action/Direct/HotelParallel.php, line: 140
-# File: src/App/Action/Direct/HotelParallel.php, line: 152
+# File: src/App/Action/Direct/HotelParallel.php, line: 142
+# File: src/App/Action/Direct/HotelParallel.php, line: 144
+# File: src/App/Action/Direct/HotelParallel.php, line: 156
 # File: src/App/Action/Direct/SearchHotels.php, line: 139
 # File: src/App/Action/Direct/SearchHotels.php, line: 140
 # File: src/App/Action/Direct/SearchHotels.php, line: 142
@@ -1340,8 +1340,8 @@ msgstr ""
 # File: src/App/Action/DOTW/Hotel.php, line: 623
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 462
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 463
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 511
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 512
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 513
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 656
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 657
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 690
@@ -2485,8 +2485,8 @@ msgstr ""
 # File: src/App/Action/COSMOBEDS/SearchHotels.php, line: 181
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 473
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 474
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 522
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 523
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 524
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 667
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 668
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 701
@@ -4837,8 +4837,8 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1323
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1524
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 878
-# File: src/App/Action/Direct/HotelParallel.php, line: 136
-# File: src/App/Action/Direct/HotelParallel.php, line: 150
+# File: src/App/Action/Direct/HotelParallel.php, line: 140
+# File: src/App/Action/Direct/HotelParallel.php, line: 154
 # File: src/App/Action/Direct/SearchHotels.php, line: 137
 # File: src/App/Action/Direct/SearchHotels.php, line: 153
 # File: src/App/Action/IntelPackageAction.php, line: 249
@@ -5358,8 +5358,8 @@ msgstr ""
 # File: src/App/Action/Coming2/SearchHotels.php, line: 380
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 533
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 534
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 590
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 591
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 592
 # File: src/App/Action/DOTW/SearchHotels.php, line: 994
 # File: src/App/Action/DOTW/SearchHotels.php, line: 995
 # File: src/App/Action/Getaroom/HotelParallelParse.php, line: 337
@@ -5483,7 +5483,7 @@ msgid "Additional Nights"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1306
-# File: src/App/Action/Direct/HotelParallel.php, line: 143
+# File: src/App/Action/Direct/HotelParallel.php, line: 147
 # File: src/App/Action/Direct/SearchHotels.php, line: 146
 # File: src/App/Action/IWTX/HotelParallelParse.php, line: 132
 # File: src/App/Action/IWTX/HotelParallelParse.php, line: 182
@@ -5559,7 +5559,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1306
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 1524
-# File: src/App/Action/Direct/HotelParallel.php, line: 145
+# File: src/App/Action/Direct/HotelParallel.php, line: 149
 # File: src/App/Action/Direct/SearchHotels.php, line: 148
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 198
 # File: src/App/Action/HyperGuest/HotelParallelMultiRoomsParse.php, line: 221
@@ -6124,11 +6124,11 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/travelers-choice.phtml, line: 692
 # File: src/App/Action/DOTW/Hotel.php, line: 590
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 376
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 403
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 404
 # File: src/App/Action/DOTW/SearchHotels.php, line: 802
 # File: src/App/Action/DOTW/SearchHotelsMulti.php, line: 679
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1430
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1398
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1431
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1399
 # File: src/App/Action/Omnibees/SearchHotels.php, line: 1653
 # File: src/App/Action/Omnibees/SearchHotelsMulti.php, line: 1526
 # File: src/App/Action/Priceline/Hotel.php, line: 275
@@ -7315,8 +7315,8 @@ msgstr ""
 # File: src/App/Action/Convencional/HotelParallelParse.php, line: 258
 # File: src/App/Action/Convencional/SearchHotels.php, line: 444
 # File: src/App/Action/Convencional/SearchHotelsMulti.php, line: 466
-# File: src/App/Action/Direct/HotelParallel.php, line: 311
-# File: src/App/Action/Direct/HotelParallel.php, line: 1437
+# File: src/App/Action/Direct/HotelParallel.php, line: 315
+# File: src/App/Action/Direct/HotelParallel.php, line: 1441
 # File: src/App/Action/Direct/SearchHotels.php, line: 302
 # File: src/App/Action/Direct/SearchHotels.php, line: 1421
 # File: src/App/Action/EETGlobal/SearchHotels.php, line: 355
@@ -7741,10 +7741,10 @@ msgstr ""
 # File: src/App/Action/Lotsofhotels/HotelParallelParse.php, line: 307
 # File: src/App/Action/Nuitee/SearchHotels.php, line: 669
 # File: src/App/Action/Nuitee/SearchHotels.php, line: 670
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1457
 # File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1458
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1425
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1459
 # File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1426
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1427
 # File: src/App/Action/Omnibees/MultiPolicies.php, line: 152
 # File: src/App/Action/Omnibees/MultiPolicies.php, line: 153
 # File: src/App/Action/Palladium/HotelParallelParse.php, line: 235
@@ -8875,8 +8875,8 @@ msgstr ""
 # File: src/App/Action/Avoris/SearchHotels.php, line: 267
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 481
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 482
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 530
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 531
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 532
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 675
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 676
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 709
@@ -8950,17 +8950,17 @@ msgstr ""
 #
 # File: src/App/Action/BahiaPrincipe/HotelParallelParse.php, line: 222
 # File: src/App/Action/BahiaPrincipe/HotelParallelParse.php, line: 224
-# File: src/App/Action/Direct/HotelParallel.php, line: 719
+# File: src/App/Action/Direct/HotelParallel.php, line: 723
 # File: src/App/Action/IBS/HotelParallelParse.php, line: 416
 # File: src/App/Action/IBS/HotelParallelParse.php, line: 418
 # File: src/App/Action/Iberostar/HotelParallelParse.php, line: 206
 # File: src/App/Action/Iberostar/HotelParallelParse.php, line: 208
 # File: src/App/Action/Ocean/HotelParallelParse.php, line: 133
 # File: src/App/Action/Ocean/HotelParallelParse.php, line: 135
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1383
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1385
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1354
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1356
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1384
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1386
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1355
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1357
 # File: src/App/Action/Palladium/HotelParallelParse.php, line: 150
 # File: src/App/Action/Palladium/HotelParallelParse.php, line: 152
 # File: src/App/Action/Riu/HotelParallelParse.php, line: 277
@@ -9112,10 +9112,10 @@ msgstr ""
 # File: src/App/Action/InfiniteHotel/HotelParallelParse.php, line: 177
 # File: src/App/Action/InfiniteHotel/SearchHotels.php, line: 326
 # File: src/App/Action/InfiniteHotel/SearchHotels.php, line: 328
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1447
-# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1449
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1415
-# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1417
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1448
+# File: src/App/Action/Omnibees/HotelParallelMultiRoomsParse.php, line: 1450
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1416
+# File: src/App/Action/Omnibees/HotelParallelParse.php, line: 1418
 # File: src/App/Action/RateHawk/SearchHotels.php, line: 389
 # File: src/App/Action/RateHawk/SearchHotels.php, line: 391
 # File: src/App/Action/Yalago/HotelParallelParse.php, line: 102
@@ -9181,8 +9181,8 @@ msgstr ""
 #
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 470
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 471
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 519
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 520
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 521
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 664
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 665
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 698
@@ -9196,8 +9196,8 @@ msgstr ""
 #
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 484
 # File: src/App/Action/DOTW/HotelParallelParse.old.php, line: 485
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 533
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 534
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 535
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 678
 # File: src/App/Action/DOTW/MultiPolicies.old.php, line: 679
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 712
@@ -9209,8 +9209,8 @@ msgstr ""
 msgid "will be charged a cancellation penalty of"
 msgstr ""
 #
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 507
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 508
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 509
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 686
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 687
 # File: src/App/Action/DOTW/Policies.php, line: 697
@@ -9218,8 +9218,8 @@ msgstr ""
 msgid "Failure to check in or cancel in advance will result in a no-show fee of"
 msgstr ""
 #
-# File: src/App/Action/DOTW/HotelParallelParse.php, line: 507
 # File: src/App/Action/DOTW/HotelParallelParse.php, line: 508
+# File: src/App/Action/DOTW/HotelParallelParse.php, line: 509
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 686
 # File: src/App/Action/DOTW/MultiPolicies.php, line: 687
 # File: src/App/Action/DOTW/Policies.php, line: 697
@@ -9312,8 +9312,8 @@ msgstr ""
 msgid "Flexible"
 msgstr ""
 #
-# File: src/App/Action/Direct/HotelParallel.php, line: 134
-# File: src/App/Action/Direct/HotelParallel.php, line: 148
+# File: src/App/Action/Direct/HotelParallel.php, line: 138
+# File: src/App/Action/Direct/HotelParallel.php, line: 152
 # File: src/App/Action/Direct/SearchHotels.php, line: 135
 # File: src/App/Action/Direct/SearchHotels.php, line: 151
 # File: src/App/Action/IntelPackageAction.php, line: 247
@@ -9325,7 +9325,7 @@ msgstr ""
 msgid "day"
 msgstr ""
 #
-# File: src/App/Action/Direct/HotelParallel.php, line: 138
+# File: src/App/Action/Direct/HotelParallel.php, line: 142
 # File: src/App/Action/Direct/SearchHotels.php, line: 139
 # File: src/App/Action/Direct/SearchHotels.php, line: 140
 # File: src/App/Action/Tourico/MultiPolicies.php, line: 493
@@ -9333,9 +9333,9 @@ msgstr ""
 msgid "full stay"
 msgstr ""
 #
-# File: src/App/Action/Direct/HotelParallel.php, line: 138
-# File: src/App/Action/Direct/HotelParallel.php, line: 140
-# File: src/App/Action/Direct/HotelParallel.php, line: 152
+# File: src/App/Action/Direct/HotelParallel.php, line: 142
+# File: src/App/Action/Direct/HotelParallel.php, line: 144
+# File: src/App/Action/Direct/HotelParallel.php, line: 156
 # File: src/App/Action/Direct/SearchHotels.php, line: 139
 # File: src/App/Action/Direct/SearchHotels.php, line: 140
 # File: src/App/Action/Direct/SearchHotels.php, line: 142
@@ -9347,9 +9347,9 @@ msgstr ""
 msgid "if cancelled"
 msgstr ""
 #
-# File: src/App/Action/Direct/HotelParallel.php, line: 138
-# File: src/App/Action/Direct/HotelParallel.php, line: 140
-# File: src/App/Action/Direct/HotelParallel.php, line: 152
+# File: src/App/Action/Direct/HotelParallel.php, line: 142
+# File: src/App/Action/Direct/HotelParallel.php, line: 144
+# File: src/App/Action/Direct/HotelParallel.php, line: 156
 # File: src/App/Action/Direct/SearchHotels.php, line: 139
 # File: src/App/Action/Direct/SearchHotels.php, line: 140
 # File: src/App/Action/Direct/SearchHotels.php, line: 142
@@ -9359,8 +9359,8 @@ msgstr ""
 msgid "before arrival"
 msgstr ""
 #
-# File: src/App/Action/Direct/HotelParallel.php, line: 1298
-# File: src/App/Action/Direct/HotelParallel.php, line: 1340
+# File: src/App/Action/Direct/HotelParallel.php, line: 1302
+# File: src/App/Action/Direct/HotelParallel.php, line: 1344
 # File: src/App/Action/Direct/SearchHotels.php, line: 1282
 # File: src/App/Action/Direct/SearchHotels.php, line: 1324
 msgid "Free"
