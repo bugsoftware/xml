@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-20 06:00-0500\n"
+"POT-Creation-Date: 2026-12-20 06:45-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3166,7 +3166,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_twilio.phtml, line: 32
 # File: console/src/Xml/Command/Templates/review.phtml, line: 31
 # File: console/src/Xml/Command/Templates/settle.phtml, line: 31
-# File: src/App/Action/AirIssueTicketAction.php, line: 1316
+# File: src/App/Action/AirIssueTicketAction.php, line: 1343
 msgid "Warm regards,"
 msgstr ""
 #
@@ -4043,7 +4043,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/notification_twilio.phtml, line: 33
 # File: console/src/Xml/Command/Templates/review.phtml, line: 32
 # File: console/src/Xml/Command/Templates/settle.phtml, line: 32
-# File: src/App/Action/AirIssueTicketAction.php, line: 1317
+# File: src/App/Action/AirIssueTicketAction.php, line: 1344
 msgid "Click & Book Team"
 msgstr ""
 #
@@ -8807,18 +8807,6 @@ msgstr ""
 msgid "Unable to fetch availability for the selected criteria. We are unable to get results."
 msgstr ""
 #
-# File: src/App/Action/AirIssueTicketAction.php, line: 1306
-msgid "Flight Ticket Confirmation: Your Itinerary and E-Ticket Details Enclosed"
-msgstr ""
-#
-# File: src/App/Action/AirIssueTicketAction.php, line: 1312
-msgid "Dear "
-msgstr ""
-#
-# File: src/App/Action/AirIssueTicketAction.php, line: 1314
-msgid "I am pleased to inform you that the airline ticket for your client's upcoming trip has been successfully issued."
-msgstr ""
-#
 # File: src/App/Action/AirportsAction.php, line: 141
 msgid "All Airports"
 msgstr ""
@@ -10242,6 +10230,18 @@ msgstr ""
 #
 # File: src/App/Action/Viator/ActivitiesDetails.php, line: 169
 msgid "minutes"
+msgstr ""
+#
+# File: src/App/Action/AirIssueTicketAction.php, line: 1333
+msgid "Flight Ticket Confirmation: Your Itinerary and E-Ticket Details Enclosed"
+msgstr ""
+#
+# File: src/App/Action/AirIssueTicketAction.php, line: 1339
+msgid "Dear "
+msgstr ""
+#
+# File: src/App/Action/AirIssueTicketAction.php, line: 1341
+msgid "I am pleased to inform you that the airline ticket for your client's upcoming trip has been successfully issued."
 msgstr ""
 #
 # File: src/App/language/languages.php, line: 12
