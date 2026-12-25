@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 12:45-0500\n"
+"POT-Creation-Date: 2026-12-25 05:32-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -342,6 +342,7 @@ msgstr ""
 # File: console/src/Xml/Command/Daytrip/CreateTransfer.php, line: 107
 # File: console/src/Xml/Command/Daytrip/CreateTransfer.php, line: 108
 # File: console/src/Xml/Command/Daytrip/CreateTransfer.php, line: 111
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 402
 msgid "Exception Error"
 msgstr ""
 #
@@ -508,6 +509,7 @@ msgstr ""
 # File: console/src/Xml/Command/Sabre/CreateCar.php, line: 210
 # File: console/src/Xml/Command/Sabre/CreateTicket.php, line: 472
 # File: console/src/Xml/Command/Travelport/CreateTicket.php, line: 281
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 481
 msgid "Process Credit Card"
 msgstr ""
 #
@@ -1875,6 +1877,9 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 388
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 79
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 18
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 384
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 386
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 388
 msgid "Reservation Pending"
 msgstr ""
 #
@@ -1885,6 +1890,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 80
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 92
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 19
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 390
 msgid "Reservation Confirmed"
 msgstr ""
 #
@@ -1894,6 +1900,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 392
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 81
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 20
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 392
 msgid "Reservation Cancelled"
 msgstr ""
 #
@@ -1903,6 +1910,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 394
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 82
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 21
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 394
 msgid "Reservation Waiting Confirmation"
 msgstr ""
 #
@@ -1912,6 +1920,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 396
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 83
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 22
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 396
 msgid "Checked In"
 msgstr ""
 #
@@ -1921,6 +1930,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 398
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 84
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 23
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 398
 msgid "Checked Out"
 msgstr ""
 #
@@ -1930,6 +1940,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 400
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 85
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 24
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 400
 msgid "Complete"
 msgstr ""
 #
@@ -1944,6 +1955,8 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 87
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 26
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 45
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 404
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 435
 msgid "Supervisor Action Required"
 msgstr ""
 #
@@ -1953,6 +1966,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 406
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 88
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 27
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 406
 msgid "Queue Reservation for Processing"
 msgstr ""
 #
@@ -1962,6 +1976,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 408
 # File: console/src/Xml/Command/Templates/voucher.phtml, line: 95
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 31
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 408
 msgid "Unknown Status"
 msgstr ""
 #
@@ -1977,6 +1992,8 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 35
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 52
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 53
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 413
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 415
 msgid "Awaiting Payment"
 msgstr ""
 #
@@ -1985,6 +2002,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3419
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 417
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 36
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 417
 msgid "Payment Received"
 msgstr ""
 #
@@ -1993,6 +2011,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3421
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 419
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 37
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 419
 msgid "Payment Refunded"
 msgstr ""
 #
@@ -2001,6 +2020,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3423
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 421
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 38
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 421
 msgid "Chargeback"
 msgstr ""
 #
@@ -2009,6 +2029,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3425
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 423
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 39
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 423
 msgid "Payment On Hold"
 msgstr ""
 #
@@ -2018,6 +2039,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 425
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 40
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 57
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 425
 msgid "Partially Paid"
 msgstr ""
 #
@@ -2027,6 +2049,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 427
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 41
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 55
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 427
 msgid "Awaiting Refund"
 msgstr ""
 #
@@ -2035,6 +2058,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3431
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 429
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 42
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 429
 msgid "Awaiting Capture"
 msgstr ""
 #
@@ -2044,6 +2068,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 431
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 43
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 58
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 431
 msgid "Payment Cancelled"
 msgstr ""
 #
@@ -2052,6 +2077,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3435
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 433
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 44
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 433
 msgid "Exception Payment Status"
 msgstr ""
 #
@@ -2060,6 +2086,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3439
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 437
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 46
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 437
 msgid "Payment Failed"
 msgstr ""
 #
@@ -2068,6 +2095,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.php, line: 3441
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 439
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 47
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 439
 msgid "Queue Payment for Processing"
 msgstr ""
 #
@@ -2089,6 +2117,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 441
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 49
 # File: console/src/Xml/Command/Templates/_report_table.phtml, line: 59
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 441
 msgid "Unknown Payment Status"
 msgstr ""
 #
@@ -2096,6 +2125,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5674
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 846
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 952
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 846
 msgid "Thank you for your order. Unfortunately, we were unable to charge your credit card. Please click below to update your payment information."
 msgstr ""
 #
@@ -2103,6 +2133,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 5675
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 847
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 953
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 847
 msgid "We'll continue trying to process your card through our system. Unfortunately, we won't be able to deliver your order if a valid card is not provided."
 msgstr ""
 #
@@ -2111,6 +2142,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 848
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 954
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 119
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 848
 msgid "Please contact us and reference"
 msgstr ""
 #
@@ -2119,6 +2151,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 849
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 955
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 120
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 849
 msgid "Please ignore this email if you have already submitted your payment."
 msgstr ""
 #
@@ -2127,6 +2160,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 850
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 956
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 121
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 850
 msgid "There could be several different reasons you're seeing a decline error message or your payment won't go through."
 msgstr ""
 #
@@ -2135,6 +2169,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 851
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 957
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 122
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 851
 msgid "You are trying to pay with an unsupported card type"
 msgstr ""
 #
@@ -2143,6 +2178,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 852
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 958
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 123
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 852
 msgid "Some electronic cards may work, but others may not"
 msgstr ""
 #
@@ -2151,6 +2187,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 853
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 959
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 124
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 853
 msgid "There are not enough funds available to process the transaction"
 msgstr ""
 #
@@ -2159,6 +2196,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 854
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 960
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 125
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 854
 msgid "Invalid Card Verification Code (CVC)"
 msgstr ""
 #
@@ -2167,6 +2205,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 855
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 961
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 126
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 855
 msgid "Pending Payment"
 msgstr ""
 #
@@ -2175,6 +2214,7 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 855
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 961
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 126
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 855
 msgid "Reservation #"
 msgstr ""
 #
@@ -2182,11 +2222,13 @@ msgstr ""
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 6092
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 1264
 # File: console/src/Xml/Command/Reservations_PaymentValidation.php, line: 1535
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 1264
 msgid "Please read and accept the terms and conditions to proceed with your reservation."
 msgstr ""
 #
 # File: console/src/Xml/Command/Reservations.backup.aug.10.2026.php, line: 4988
 # File: console/src/Xml/Command/Reservations_CreateBookings.php, line: 126
+# File: _backup/airlock.20261224/console_src_Xml_Command_Reservations_CreateBookings.php, line: 126
 msgid "Urgent: Immediate Payment Required to Confirm Booking"
 msgstr ""
 #
