@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 15:15-0500\n"
+"POT-Creation-Date: 2026-12-29 02:48-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -372,7 +372,7 @@ msgstr ""
 # File: console/src/Xml/Command/Coming2/CreateHotel.php, line: 394
 # File: console/src/Xml/Command/Coming2/CreateHotel.php, line: 471
 # File: console/src/Xml/Command/CreditCardProcessing/authorizenet.php, line: 1084
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8683
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8696
 # File: console/src/Xml/Command/DOTW/CancelHotel.php, line: 267
 # File: console/src/Xml/Command/DOTW/CancelHotel.php, line: 629
 # File: console/src/Xml/Command/DOTW/CreateHotel.php, line: 532
@@ -1317,16 +1317,16 @@ msgstr ""
 msgid "Authorize.net Credit Card Processing"
 msgstr ""
 #
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 3680
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 7410
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 3693
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 7423
 msgid "Assistance Required: Pending Reservation Review"
 msgstr ""
 #
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8668
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8681
 msgid "A CyberSource transaction has been initiated for reservation #"
 msgstr ""
 #
-# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8683
+# File: console/src/Xml/Command/CreditCardProcessing/cybersource.php, line: 8696
 msgid "Cybersource Credit Card Processing"
 msgstr ""
 #
@@ -1820,24 +1820,28 @@ msgstr ""
 msgid "Cancelled"
 msgstr ""
 #
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 499
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 510
 # File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 130
+# File: Claude outputs/airloc-lint/SendTicketNotification.php, line: 510
 msgid "Airline Tickets Issued"
 msgstr ""
 #
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 500
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 511
 # File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 136
+# File: Claude outputs/airloc-lint/SendTicketNotification.php, line: 511
 msgid "Your e‑tickets for booking"
 msgstr ""
 #
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 500
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 511
 # File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 136
+# File: Claude outputs/airloc-lint/SendTicketNotification.php, line: 511
 msgid "are now available."
 msgstr ""
 #
-# File: console/src/Xml/Command/SendTicketNotification.php, line: 502
+# File: console/src/Xml/Command/SendTicketNotification.php, line: 513
 # File: console/src/Xml/Command/SendPushNotificationTicket.php, line: 134
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 558
+# File: Claude outputs/airloc-lint/SendTicketNotification.php, line: 513
 msgid "Ticket"
 msgstr ""
 #
