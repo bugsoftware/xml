@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 10:25-0500\n"
+"POT-Creation-Date: 2026-12-30 10:47-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -444,6 +444,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 65
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 75
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 52
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 59
 # File: console/src/Xml/Command/Tourico/CreateCar.php, line: 320
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 354
 # File: console/src/Xml/Command/Tourico/CreateCruise.php, line: 748
@@ -3653,6 +3654,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/checkincruises.phtml, line: 30
 # File: console/src/Xml/Command/Templates/reservation_v2.phtml, line: 2615
 # File: console/src/Xml/Command/Templates/voucher3.phtml, line: 63
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 34
 msgid "Ship"
 msgstr ""
 #
@@ -4423,6 +4425,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 120
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 138
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 104
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 40
 msgid "Agent"
 msgstr ""
 #
@@ -5263,6 +5266,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 114
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 132
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 98
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 37
 msgid "Passenger"
 msgstr ""
 #
@@ -6633,6 +6637,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 51
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 32
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 63
 #, php-format
 msgid "Dear %s,"
 msgstr ""
@@ -6640,6 +6645,7 @@ msgstr ""
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 45
 # File: console/src/Xml/Command/Templates/ticket_pending.phtml, line: 51
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 32
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 63
 msgid "Dear agent,"
 msgstr ""
 #
@@ -6696,6 +6702,7 @@ msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_warning.phtml, line: 132
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 116
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 71
 msgid "View reservation and pay"
 msgstr ""
 #
@@ -6858,11 +6865,119 @@ msgid "Sailing"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 84
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 36
 msgid "Cruise line booking"
 msgstr ""
 #
 # File: console/src/Xml/Command/Templates/deadline_cruise.phtml, line: 88
 msgid "Balance due"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 15
+msgid "Card declined"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 16
+msgid "The card was declined"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 19
+msgid "Check first"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 20
+msgid "We do not know if the card was charged"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 22
+msgid "Payment failed"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 23
+msgid "The cruise line could not process the payment"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 31
+msgid "Amount"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 32
+msgid "Card"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 32
+#, php-format
+msgid "ending in %s"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 33
+msgid "Cruise line"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 35
+msgid "Sails"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 41
+msgid "Failed attempts"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 41
+msgid "automatic payments stop after 3"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 57
+msgid "TEST - sent from the console, only to you."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 59
+msgid "Cruise payment"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 64
+#, php-format
+msgid "The payment of %s to %s on the card ending in %s was declined, so it was not completed."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 65
+msgid "You can fix it in one of these ways:"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 67
+#, php-format
+msgid "Call the bank and ask them to approve a charge from %s, which may show as international. Then enter the same card again with the payment link."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 68
+msgid "Or enter a different card with the payment link."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 70
+msgid "The payment link is on the reservation page."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 73
+msgid "The agent was asked to call the bank or enter another card. Once a card is entered, check the amount and send the payment again."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 75
+msgid "There was no clear answer from the cruise line. Check the booking in its portal before paying again: the card may have been charged. The agent was not notified."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 77
+msgid "This does not look like a problem with the card, so the agent was not notified. Review the message below before trying again."
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 81
+msgid "Message from the cruise line"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 92
+msgid "To send the payment again (console)"
+msgstr ""
+#
+# File: console/src/Xml/Command/Templates/cruise_payment_failed.phtml, line: 96
+msgid "This is an automated message."
 msgstr ""
 #
 # File: console/src/Xml/Command/TicketPaymentFailed.php, line: 117
@@ -6996,6 +7111,21 @@ msgstr ""
 #
 # File: console/src/Xml/Command/TicketPendingAlerts.php, line: 970
 msgid "agent"
+msgstr ""
+#
+# File: console/src/Xml/Command/CruisePaymentFailed.php, line: 222
+#, php-format
+msgid "Card declined: cruise reservation #%s"
+msgstr ""
+#
+# File: console/src/Xml/Command/CruisePaymentFailed.php, line: 225
+#, php-format
+msgid "Check before paying again: cruise reservation #%s"
+msgstr ""
+#
+# File: console/src/Xml/Command/CruisePaymentFailed.php, line: 227
+#, php-format
+msgid "Cruise payment failed: reservation #%s"
 msgstr ""
 #
 # File: console/vendor/sendgrid/php-http-client/test/unit/ClientTest.php, line: 41
